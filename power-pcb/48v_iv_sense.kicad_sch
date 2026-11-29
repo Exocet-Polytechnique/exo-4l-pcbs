@@ -4311,7 +4311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "042eae3e-796f-4ee9-9788-e3c78c40ff45")
-		(property "Reference" "U10"
+		(property "Reference" "U13"
 			(at 79.4319 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4425,6 +4425,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U10")
 					(unit 1)
@@ -4445,7 +4451,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bc028ab-d17e-413d-bf0c-44b5cde6b07f")
-		(property "Reference" "TP47"
+		(property "Reference" "TP34"
 			(at 170.18 107.4419 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4549,6 +4555,16 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP34")
+					(unit 1)
+					(variant
+						(name "JLCPCB")
+						(dnp yes)
+					)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP47")
 					(unit 1)
@@ -4572,7 +4588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d517884-743d-4e6a-8a78-fc8888a1c4bc")
-		(property "Reference" "C43"
+		(property "Reference" "C32"
 			(at 55.88 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4668,6 +4684,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C43")
 					(unit 1)
@@ -4687,7 +4709,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1dced52d-b1f9-468a-b5b7-877c46c6d6e1")
-		(property "Reference" "C45"
+		(property "Reference" "C34"
 			(at 78.74 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4783,6 +4805,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C45")
 					(unit 1)
@@ -4802,7 +4830,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1de1b3ac-2400-4e7a-825e-df33a57cf934")
-		(property "Reference" "L5"
+		(property "Reference" "L2"
 			(at 99.06 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4896,6 +4924,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "L5")
 					(unit 1)
@@ -4916,7 +4950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2023ceb3-aec6-4dc4-aed7-a86fee602181")
-		(property "Reference" "U12"
+		(property "Reference" "U15"
 			(at 215.9 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5028,6 +5062,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U12")
 					(unit 1)
@@ -5106,6 +5146,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#FLG04")
 					(unit 1)
@@ -5124,7 +5170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e078442-bff0-4e95-be5a-88409032a14f")
-		(property "Reference" "R25"
+		(property "Reference" "R15"
 			(at 158.75 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5220,6 +5266,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R25")
 					(unit 1)
@@ -5239,7 +5291,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32ec69d0-6dd7-41c4-9ee8-78cc73eebd9d")
-		(property "Reference" "U9"
+		(property "Reference" "U8"
 			(at 223.52 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5375,6 +5427,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U8")
+					(unit 3)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U9")
 					(unit 3)
@@ -5454,6 +5512,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#PWR068")
 					(unit 1)
@@ -5473,7 +5537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39f03aad-aba1-4c99-b264-19a9d1e71f72")
-		(property "Reference" "J8"
+		(property "Reference" "J5"
 			(at 21.59 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5584,6 +5648,16 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "J5")
+					(unit 1)
+					(variant
+						(name "JLCPCB")
+						(dnp yes)
+					)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "J8")
 					(unit 1)
@@ -5606,7 +5680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fe49468-d807-4d4b-9a62-e1b6fd14a501")
-		(property "Reference" "R23"
+		(property "Reference" "R13"
 			(at 158.75 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,6 +5776,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R23")
 					(unit 1)
@@ -5721,7 +5801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c845143-3a35-4237-95b4-605d10740969")
-		(property "Reference" "TP48"
+		(property "Reference" "TP35"
 			(at 50.8 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5804,6 +5884,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP35")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP48")
 					(unit 1)
@@ -5824,7 +5910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "632c73db-d9e5-4fc7-9eea-7e16bb47cab9")
-		(property "Reference" "R27"
+		(property "Reference" "R19"
 			(at 190.5 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5920,6 +6006,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R27")
 					(unit 1)
@@ -5938,7 +6030,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ca6191b-0f79-4067-9370-a3549296cabd")
-		(property "Reference" "TP42"
+		(property "Reference" "TP29"
 			(at 186.69 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,6 +6113,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP29")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP42")
 					(unit 1)
@@ -6040,7 +6138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cafe5e9-28fb-4f99-aef9-c64a4cd4510f")
-		(property "Reference" "TP43"
+		(property "Reference" "TP30"
 			(at 36.83 93.2179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6122,6 +6220,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP30")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP43")
 					(unit 1)
@@ -6140,7 +6244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "728d2cbe-65c7-4ab3-9bcd-b5fbc9aace47")
-		(property "Reference" "U11"
+		(property "Reference" "U14"
 			(at 115.57 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6260,6 +6364,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U11")
 					(unit 1)
@@ -6338,6 +6448,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#FLG05")
 					(unit 1)
@@ -6356,7 +6472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82eba8d1-044b-402e-8099-99946c850c45")
-		(property "Reference" "R21"
+		(property "Reference" "R11"
 			(at 143.51 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6452,6 +6568,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R21")
 					(unit 1)
@@ -6470,7 +6592,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85ad1b79-84e3-4429-a4bc-f019bd2f8b06")
-		(property "Reference" "R24"
+		(property "Reference" "R14"
 			(at 68.58 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6566,6 +6688,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R24")
 					(unit 1)
@@ -6585,7 +6713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87c52e52-52c1-40b1-8748-dd007e60f778")
-		(property "Reference" "C40"
+		(property "Reference" "C29"
 			(at 69.85 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6681,6 +6809,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C40")
 					(unit 1)
@@ -6701,7 +6835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e4e4064-3b14-4eb6-a99c-1f032f1d2edf")
-		(property "Reference" "R26"
+		(property "Reference" "R16"
 			(at 180.34 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,6 +6931,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R26")
 					(unit 1)
@@ -6815,7 +6955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e99413a-8f03-4b6d-9933-e5cceda4e440")
-		(property "Reference" "U9"
+		(property "Reference" "U8"
 			(at 173.99 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,6 +7089,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U8")
+					(unit 2)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U9")
 					(unit 2)
@@ -7028,6 +7174,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#PWR069")
 					(unit 1)
@@ -7047,7 +7199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f3a28c9-916d-4b0c-94e3-579299492952")
-		(property "Reference" "L4"
+		(property "Reference" "L1"
 			(at 67.31 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7141,6 +7293,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "L4")
 					(unit 1)
@@ -7160,7 +7318,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1b62013-5ebe-450f-8cb8-ef6e2e9b5b22")
-		(property "Reference" "TP45"
+		(property "Reference" "TP32"
 			(at 36.83 104.9019 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,6 +7400,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP32")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP45")
 					(unit 1)
@@ -7260,7 +7424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adefc6ee-a8a5-4eda-9212-200acf20a62d")
-		(property "Reference" "R28"
+		(property "Reference" "R29"
 			(at 127 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7356,6 +7520,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R28")
 					(unit 1)
@@ -7375,7 +7545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b35a621c-8945-43f2-8b58-c91a79b62b56")
-		(property "Reference" "C44"
+		(property "Reference" "C33"
 			(at 67.31 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7471,6 +7641,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C44")
 					(unit 1)
@@ -7490,7 +7666,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9593297-2d9c-4a6f-95b8-fd012b50b484")
-		(property "Reference" "TP46"
+		(property "Reference" "TP33"
 			(at 50.8 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,6 +7749,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP33")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP46")
 					(unit 1)
@@ -7591,7 +7773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd08ff43-8abe-4310-bf38-1d07d2a9aeb6")
-		(property "Reference" "U9"
+		(property "Reference" "U8"
 			(at 160.02 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7725,6 +7907,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "U9")
 					(unit 1)
@@ -7743,7 +7931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd4ac9af-fca7-468a-8ba9-3b63489f8921")
-		(property "Reference" "R20"
+		(property "Reference" "R10"
 			(at 132.08 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7839,6 +8027,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R20")
 					(unit 1)
@@ -7859,7 +8053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5fcaa45-1816-4e1e-92ce-c18c9a61c392")
-		(property "Reference" "TP44"
+		(property "Reference" "TP31"
 			(at 170.18 95.7579 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7963,6 +8157,16 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "TP31")
+					(unit 1)
+					(variant
+						(name "JLCPCB")
+						(dnp yes)
+					)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP44")
 					(unit 1)
@@ -7986,7 +8190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c953e2cb-0d07-45d6-836a-616d72e5c36c")
-		(property "Reference" "C42"
+		(property "Reference" "C31"
 			(at 101.6 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8082,6 +8286,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C42")
 					(unit 1)
@@ -8101,7 +8311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc67f1d6-112e-49ed-98ec-18e1637077f3")
-		(property "Reference" "C46"
+		(property "Reference" "C35"
 			(at 90.17 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8197,6 +8407,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C46")
 					(unit 1)
@@ -8215,7 +8431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc643cd8-e2c8-483d-833c-082c2bbd88f0")
-		(property "Reference" "R22"
+		(property "Reference" "R12"
 			(at 68.58 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8311,6 +8527,12 @@
 		)
 		(instances
 			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R22")
 					(unit 1)
@@ -8330,7 +8552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe2b09c8-3c17-406d-b3cf-c03131e492fc")
-		(property "Reference" "C41"
+		(property "Reference" "C30"
 			(at 207.01 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8425,6 +8647,12 @@
 			(uuid "420869ec-bc40-44e5-ac9a-558d294c4a29")
 		)
 		(instances
+			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "C30")
+					(unit 1)
+				)
+			)
 			(project "power-pcb"
 				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C41")

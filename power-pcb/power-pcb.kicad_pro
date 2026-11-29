@@ -705,19 +705,9 @@
         "filename": "power-pcb.kicad_sch",
         "name": "power-pcb",
         "uuid": "4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-      },
-      {
-        "filename": "relay_board.kicad_sch",
-        "name": "Relay Board",
-        "uuid": "1b53d9a2-d601-49e6-8dd5-c533e891a127"
-      },
-      {
-        "filename": "battery_sensing.kicad_sch",
-        "name": "Battery Sensing",
-        "uuid": "4fa3a345-be46-4633-8a78-edcbd88dbbde"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-44,#PWR55-69,#SYM1-2,C1-20,C29-46,D1-6,F1-2,FB1,H1-4,J1-2,J5-8,JP1-2,L4-5,Q1,R1-8,R17-28,SW1,SYM1-2,TP1-20,TP29-48,U1-4,U6-12,Y1",
+    "used_designators": "#FLG1-5,#PWR1-50,#PWR55-69,#PWR72-73,#PWR84-85,#SYM1-2,C1-48,C54,C62-63,D1-6,F1-2,FB1,H1-4,J1-10,J12,JP1-4,L1-2,L4-5,Q1-2,R1-31,R38,SW1,SYM1-2,TP1-50,TP68-71,U1-18,U24-25,Y1",
     "variants": [
       {
         "name": "JLCPCB"
@@ -734,16 +724,28 @@
       "STM32 Base Layout"
     ],
     [
-      "1b53d9a2-d601-49e6-8dd5-c533e891a127",
-      "Relay Board"
+      "ba45069d-7f4f-43e7-a699-f39c8c996f64",
+      "DC-DC converter"
     ],
     [
-      "4fa3a345-be46-4633-8a78-edcbd88dbbde",
+      "0d28d8bf-89ce-421b-9bb5-dd59ed85128d",
       "Battery Sensing"
     ],
     [
       "8fb4f303-6015-43c7-8ed5-184ae7a46e4e",
       "Auxiliary Battery I-V Sensing"
+    ],
+    [
+      "5ed24a43-6002-419c-8340-3da1bd115259",
+      "Charge Controller"
+    ],
+    [
+      "18e5a52c-8986-4329-8da4-3f21da626e3c",
+      "Charge Controller Isolated UART"
+    ],
+    [
+      "425bf099-ce7c-4859-b542-d86cfc5ab4fe",
+      "Relay Board"
     ]
   ],
   "text_variables": {

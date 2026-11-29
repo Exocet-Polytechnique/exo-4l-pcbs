@@ -476,6 +476,148 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 129.54 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7556c403-bd29-4947-8088-b182255feca5")
+	)
+	(junction
+		(at 129.54 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcb9959b-0170-4335-93b6-bbf7f7390884")
+	)
+	(wire
+		(pts
+			(xy 129.54 121.92) (xy 129.54 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06113685-07aa-4636-97a3-c28aecac19ce")
+	)
+	(wire
+		(pts
+			(xy 133.35 119.38) (xy 129.54 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d35c9d8-6a61-4cd8-b0f9-c2016583711c")
+	)
+	(wire
+		(pts
+			(xy 66.04 54.61) (xy 77.47 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "104f94c3-f4df-4745-b91f-967f103f8645")
+	)
+	(wire
+		(pts
+			(xy 133.35 124.46) (xy 129.54 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cbd8d12-a4b2-4b51-b870-5299d8f58584")
+	)
+	(wire
+		(pts
+			(xy 129.54 123.19) (xy 129.54 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aabf556-be30-49bb-b865-b4a8ee31a42e")
+	)
+	(wire
+		(pts
+			(xy 127 48.26) (xy 133.35 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c32aa7-00d5-411f-8b83-ff15001a529f")
+	)
+	(wire
+		(pts
+			(xy 133.35 121.92) (xy 129.54 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff2d5cb-e074-4e51-b53b-b83da01847e4")
+	)
+	(wire
+		(pts
+			(xy 127 52.07) (xy 133.35 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cba0e26-589c-4a15-8e04-303b0baabf58")
+	)
+	(wire
+		(pts
+			(xy 127 123.19) (xy 129.54 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d50cbc-49f7-4560-b462-3766f656a3ac")
+	)
+	(wire
+		(pts
+			(xy 129.54 118.11) (xy 127 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad5af03b-2f3b-48a5-ad84-ca38b5a45a71")
+	)
+	(wire
+		(pts
+			(xy 129.54 119.38) (xy 129.54 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8bd1920-22fb-4345-a395-6b7ccdafad99")
+	)
+	(wire
+		(pts
+			(xy 133.35 116.84) (xy 129.54 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9cc1755-478f-447c-a222-b964a5006a84")
+	)
+	(wire
+		(pts
+			(xy 129.54 116.84) (xy 129.54 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e62230d9-b9f1-445f-b5f4-f3d61fb0971e")
+	)
 	(symbol
 		(lib_id "Exocet:SYM_Logo_Exocet")
 		(at 273.05 39.37 0)
@@ -629,8 +771,295 @@
 		)
 	)
 	(sheet
-		(at 13.97 16.51)
-		(size 50.8 63.5)
+		(at 133.35 114.3)
+		(size 24.13 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0d28d8bf-89ce-421b-9bb5-dd59ed85128d")
+		(property "Sheetname" "Battery Sensing"
+			(at 133.35 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery_sensing.kicad_sch"
+			(at 133.35 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" input
+			(at 133.35 116.84 180)
+			(uuid "8e2e1b8a-28f8-45d8-ad70-24ee51fa9566")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 133.35 119.38 180)
+			(uuid "31516c90-ebe6-494b-9ec3-9ec9f1bcc588")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 133.35 121.92 180)
+			(uuid "e552f56f-7f31-4d3d-bbc1-cbfc3a2bec2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 133.35 124.46 180)
+			(uuid "83ef95ec-c8d0-4d6e-a92d-1ea93db79a9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 81.28)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "425bf099-ce7c-4859-b542-d86cfc5ab4fe")
+		(property "Sheetname" "Relay Board"
+			(at 133.35 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "relay_board.kicad_sch"
+			(at 133.35 106.934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+24V_CONTACTORS" input
+			(at 133.35 83.82 180)
+			(uuid "ba0c977d-ab68-4d58-a60d-024223a412f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUXILIARY_BATTERY_SWITCH" input
+			(at 133.35 86.36 180)
+			(uuid "3e41e8c0-b075-449b-8059-ef24b003423b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOP_SWITCH" input
+			(at 133.35 88.9 180)
+			(uuid "58b94774-5fde-4120-948f-3bafe8deafcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKING_RESISTOR_SWITCH" input
+			(at 133.35 91.44 180)
+			(uuid "e0ed4cf7-1174-421d-88cb-7fda6b9e0348")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DC_DC_PRECHARGE_STAGE_1" input
+			(at 133.35 93.98 180)
+			(uuid "24ce4c84-4a1a-4cb6-89f3-2d7324860108")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DC_DC_PRECHARGE_STAGE_2" input
+			(at 133.35 96.52 180)
+			(uuid "3a485cb1-db86-4f06-80dc-ddf0c5e920f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR_PRECHARGE_STAGE_1" input
+			(at 133.35 99.06 180)
+			(uuid "fc1999f8-c079-496c-a7e9-52bf101acccf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOTOR_PRECHARGE_STAGE_2" input
+			(at 133.35 101.6 180)
+			(uuid "a9065fd8-dc86-4a17-ac14-5fd2b1748698")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STORAGE_BATTERY_SWITCH" input
+			(at 133.35 104.14 180)
+			(uuid "c5404048-a329-4e14-849b-df0d9dd18d26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 45.72)
+		(size 22.86 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5ed24a43-6002-419c-8340-3da1bd115259")
+		(property "Sheetname" "Charge Controller"
+			(at 133.35 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charge_controller.kicad_sch"
+			(at 133.35 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MPPT_TX" input
+			(at 133.35 48.26 180)
+			(uuid "368d30fd-1107-4095-a47e-0ef21b5d9f8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MPPT_RX" output
+			(at 133.35 52.07 180)
+			(uuid "775f7737-f86e-43ae-bb7c-f254b8d28c99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 36.83)
+		(size 49.53 101.6)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -645,7 +1074,7 @@
 		)
 		(uuid "7d59fd70-1fff-4c9c-ae77-583b08aef567")
 		(property "Sheetname" "STM32 Base Layout"
-			(at 13.97 15.7984 0)
+			(at 77.47 36.1184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -656,7 +1085,7 @@
 			)
 		)
 		(property "Sheetfile" "stm32_base.kicad_sch"
-			(at 13.97 80.5946 0)
+			(at 77.47 139.0146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -667,10 +1096,116 @@
 				(justify left top)
 			)
 		)
+		(pin "MPPT_RX" input
+			(at 127 52.07 0)
+			(uuid "b9a087a9-f801-4c15-ab23-0c8c9d97f431")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 127 118.11 0)
+			(uuid "8eea913c-4bef-4b5f-be3a-2c5ed91897f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 127 123.19 0)
+			(uuid "1d36ac74-805a-4b14-a583-6f7d8b79c0d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DCDC_WAKEUP_EN" output
+			(at 77.47 54.61 180)
+			(uuid "0a342a9c-f10f-4374-b513-19be79353488")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MPPT_TX" output
+			(at 127 48.26 0)
+			(uuid "0b2b587a-e7f6-4e92-a449-33d9ef403fbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 45.72)
+		(size 30.48 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ba45069d-7f4f-43e7-a699-f39c8c996f64")
+		(property "Sheetname" "DC-DC converter"
+			(at 35.56 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dcdc_converter.kicad_sch"
+			(at 35.56 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DCDC_WAKEUP_EN" input
+			(at 66.04 54.61 0)
+			(uuid "af5ad968-ee9f-447f-ae91-5d55b6cf8e01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(page "3")
 				)
 			)
 		)
