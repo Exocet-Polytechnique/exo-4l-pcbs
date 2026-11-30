@@ -3167,121 +3167,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 218.44 107.95)
@@ -3710,16 +3595,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 167.64) (xy 57.15 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18d7f136-10e6-4d4f-a1bc-d18096baa712")
-	)
-	(wire
-		(pts
 			(xy 234.95 134.62) (xy 234.95 139.7)
 		)
 		(stroke
@@ -3727,16 +3602,6 @@
 			(type default)
 		)
 		(uuid "19d235f7-e852-43f5-97b0-9fa3415709f6")
-	)
-	(wire
-		(pts
-			(xy 116.84 181.61) (xy 116.84 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e063c59-751e-4383-9544-3425abe6cd62")
 	)
 	(wire
 		(pts
@@ -3830,16 +3695,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 167.64) (xy 68.58 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "377fa8e8-58c4-421a-a608-394f7c182b4a")
-	)
-	(wire
-		(pts
 			(xy 229.87 68.58) (xy 229.87 67.31)
 		)
 		(stroke
@@ -3877,16 +3732,6 @@
 			(type default)
 		)
 		(uuid "38c5da4a-a206-4989-9edd-af7dffae476d")
-	)
-	(wire
-		(pts
-			(xy 72.39 181.61) (xy 60.96 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39b058ef-f461-4424-b43b-75faa658be93")
 	)
 	(wire
 		(pts
@@ -3960,7 +3805,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 168.91) (xy 80.01 167.64)
+			(xy 71.12 168.91) (xy 71.12 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3980,7 +3825,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 167.64) (xy 53.34 167.64)
+			(xy 57.15 167.64) (xy 67.31 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3997,16 +3842,6 @@
 			(type default)
 		)
 		(uuid "555147d1-6f8c-4720-a3cc-d065370c93e7")
-	)
-	(wire
-		(pts
-			(xy 60.96 181.61) (xy 60.96 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56561e2c-5bda-4437-9488-cfb60aebccac")
 	)
 	(wire
 		(pts
@@ -4050,16 +3885,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 167.64) (xy 119.38 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d76b955-ffae-4606-a0e2-e2848f7671c6")
-	)
-	(wire
-		(pts
 			(xy 186.69 140.97) (xy 185.42 140.97)
 		)
 		(stroke
@@ -4077,16 +3902,6 @@
 			(type default)
 		)
 		(uuid "652d80bf-66ce-41a9-b0e3-bf6fba6680a3")
-	)
-	(wire
-		(pts
-			(xy 62.23 167.64) (xy 57.15 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ea5287e-d375-453a-9d3e-76f7cb1437a0")
 	)
 	(wire
 		(pts
@@ -4140,7 +3955,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 168.91) (xy 104.14 167.64)
+			(xy 95.25 168.91) (xy 95.25 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4180,17 +3995,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 181.61) (xy 116.84 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "844464e6-e728-4218-a21c-fd017f3ab8f8")
-	)
-	(wire
-		(pts
-			(xy 104.14 167.64) (xy 114.3 167.64)
+			(xy 95.25 167.64) (xy 105.41 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4230,7 +4035,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 182.88) (xy 43.18 181.61)
+			(xy 59.69 182.88) (xy 59.69 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4260,16 +4065,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 181.61) (xy 130.81 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f98a327-3481-4a7e-b589-159787f37328")
-	)
-	(wire
-		(pts
 			(xy 171.45 119.38) (xy 171.45 127)
 		)
 		(stroke
@@ -4290,7 +4085,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 181.61) (xy 104.14 182.88)
+			(xy 91.44 181.61) (xy 91.44 182.88)
 		)
 		(stroke
 			(width 0)
@@ -4310,17 +4105,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 181.61) (xy 92.71 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "940a1675-9237-4595-8a27-a132374bd4d4")
-	)
-	(wire
-		(pts
-			(xy 80.01 167.64) (xy 85.09 167.64)
+			(xy 71.12 167.64) (xy 76.2 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4357,26 +4142,6 @@
 			(type default)
 		)
 		(uuid "9a542652-f19f-4ac3-888a-1ac8ebd75bbe")
-	)
-	(wire
-		(pts
-			(xy 130.81 181.61) (xy 130.81 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b59641a-78b6-4a67-8e27-1fee940b7f4b")
-	)
-	(wire
-		(pts
-			(xy 119.38 167.64) (xy 119.38 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b850798-5cf4-4e7c-8493-3c34b9c3aeea")
 	)
 	(wire
 		(pts
@@ -4420,16 +4185,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 167.64) (xy 68.58 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a463a183-b175-47f1-87f4-ceb0bd5810c6")
-	)
-	(wire
-		(pts
 			(xy 78.74 44.45) (xy 96.52 44.45)
 		)
 		(stroke
@@ -4450,7 +4205,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 181.61) (xy 104.14 181.61)
+			(xy 100.33 181.61) (xy 91.44 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4630,7 +4385,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 168.91) (xy 43.18 167.64)
+			(xy 57.15 168.91) (xy 57.15 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4680,7 +4435,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 167.64) (xy 91.44 168.91)
+			(xy 82.55 167.64) (xy 82.55 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4700,7 +4455,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 181.61) (xy 57.15 181.61)
+			(xy 59.69 181.61) (xy 73.66 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4850,17 +4605,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 181.61) (xy 92.71 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eecdbbb3-4fde-493d-ba1c-be4c82d506ac")
-	)
-	(wire
-		(pts
-			(xy 91.44 167.64) (xy 95.25 167.64)
+			(xy 82.55 167.64) (xy 86.36 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4909,7 +4654,7 @@
 		(uuid "fd71c28c-9841-4452-85d0-7a7b57747408")
 	)
 	(label "24V_NET"
-		(at 114.3 167.64 180)
+		(at 105.41 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4917,16 +4662,6 @@
 			(justify right bottom)
 		)
 		(uuid "04b83dfa-949f-4ed1-a6f9-34303d8c9e62")
-	)
-	(label "~{ALCC}"
-		(at 99.06 181.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "065de2a1-753b-4f06-941c-50267c2ae8ee")
 	)
 	(label "24V_SNS"
 		(at 96.52 54.61 180)
@@ -4959,7 +4694,7 @@
 		(uuid "0b876074-e785-43fd-bf4d-362b6102e91f")
 	)
 	(label "FB"
-		(at 95.25 167.64 180)
+		(at 86.36 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4969,7 +4704,7 @@
 		(uuid "0d35a581-8749-4b99-8960-f73383c4c88a")
 	)
 	(label "24V_DIAG_EN"
-		(at 57.15 181.61 180)
+		(at 73.66 181.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5017,16 +4752,6 @@
 			(justify left bottom)
 		)
 		(uuid "32323a71-6b9f-4261-872b-f2fabfbb6e5b")
-	)
-	(label "ONE_WIRE"
-		(at 130.81 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "338ef204-2157-46db-aa1b-997a88eef7a7")
 	)
 	(label "ONE_WIRE"
 		(at 58.42 135.89 180)
@@ -5088,16 +4813,6 @@
 		)
 		(uuid "5d2c9297-4e9a-4731-8790-d2c43dce333a")
 	)
-	(label "SDA"
-		(at 62.23 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "621a2e1c-467a-4627-b6e6-2c104a293a8e")
-	)
 	(label "24V_LATCH"
 		(at 171.45 57.15 0)
 		(effects
@@ -5129,7 +4844,7 @@
 		(uuid "7ce77e97-7ff8-4cf7-8d5f-278758de3eab")
 	)
 	(label "EN_MODE"
-		(at 53.34 167.64 180)
+		(at 67.31 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5148,18 +4863,8 @@
 		)
 		(uuid "8b35fc9c-4877-47f4-810b-26262164a845")
 	)
-	(label "24V_~{FAULT}"
-		(at 72.39 181.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8c199e0f-6097-4a10-993d-53c3105b1dd7")
-	)
 	(label "VCC"
-		(at 85.09 167.64 180)
+		(at 76.2 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5209,7 +4914,7 @@
 		(uuid "a55fd438-5e89-47f5-b07d-2d14d697f94f")
 	)
 	(label "24V_EN"
-		(at 113.03 181.61 180)
+		(at 100.33 181.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5238,16 +4943,6 @@
 		)
 		(uuid "b8acca55-5785-4db5-ad0f-4c96c679ce24")
 	)
-	(label "24V_SNS"
-		(at 127 181.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c13aa5b8-4dea-4414-86ca-6008cb61cb31")
-	)
 	(label "SDA"
 		(at 207.01 130.81 180)
 		(effects
@@ -5258,16 +4953,6 @@
 		)
 		(uuid "c62ae14b-9b32-4bb1-ad8d-dd200ec9906f")
 	)
-	(label "EEPROM_~{WC}"
-		(at 143.51 181.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d49a9891-c62c-4c7a-8c6c-b4e4c8148791")
-	)
 	(label "SDA"
 		(at 96.52 62.23 180)
 		(effects
@@ -5277,16 +4962,6 @@
 			(justify right bottom)
 		)
 		(uuid "e73689ea-0a39-4cdd-9642-508cfe48f873")
-	)
-	(label "SCL"
-		(at 73.66 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e7f66e29-9627-4488-9224-a7896fe7b418")
 	)
 	(label "24V_~{FAULT}"
 		(at 96.52 49.53 180)
@@ -5383,85 +5058,6 @@
 			(project "telemetry-battery-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 119.38 168.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "0307f11a-b03a-44c9-bbb0-6f467ad8ffff")
-		(property "Reference" "TP35"
-			(at 121.92 170.9419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 121.92 173.4819 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 114.3 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ONE_WIRE"
-			(at 119.38 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b06f7b73-4cfe-41ef-ab34-52692d9f7660")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP35")
 					(unit 1)
 				)
 			)
@@ -5641,85 +5237,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 60.96 182.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "0c825968-7d56-4d4a-9349-6c9c5325c809")
-		(property "Reference" "TP26"
-			(at 63.5 184.9119 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 63.5 187.4519 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 55.88 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "24V_~{FAULT}"
-			(at 60.96 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0859a2c4-03ec-4675-a471-658054ba1c05")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Exocet:SYM_Logo_Exocet")
 		(at 273.05 39.37 0)
 		(unit 1)
@@ -5790,85 +5307,6 @@
 			(project "telemetry-battery-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "SYM2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 134.62 168.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "12626dd7-31e7-478e-b855-24021cacda94")
-		(property "Reference" "TP37"
-			(at 137.16 170.9419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 137.16 173.4819 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 129.54 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "+24V"
-			(at 134.62 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a308afb-768c-421e-88ff-5debacc33943")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP37")
 					(unit 1)
 				)
 			)
@@ -6126,7 +5564,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 104.14 182.88 180)
+		(at 91.44 182.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6137,7 +5575,7 @@
 		(fields_autoplaced yes)
 		(uuid "184a7bad-2390-407d-8b01-be3acef8f584")
 		(property "Reference" "TP33"
-			(at 106.68 184.9119 0)
+			(at 93.98 184.9119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6148,7 +5586,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 106.68 187.4519 0)
+			(at 93.98 187.4519 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6159,7 +5597,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 99.06 182.88 0)
+			(at 86.36 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6170,7 +5608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 182.88 0)
+			(at 86.36 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6181,7 +5619,7 @@
 			)
 		)
 		(property "Description" "24V_EN"
-			(at 104.14 182.88 0)
+			(at 91.44 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +5721,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 43.18 182.88 180)
+		(at 59.69 182.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6294,7 +5732,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c5c44ef-0705-4c80-b14e-e45ba6d4cddf")
 		(property "Reference" "TP23"
-			(at 45.72 184.9119 0)
+			(at 62.23 184.9119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6305,7 +5743,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 45.72 187.4519 0)
+			(at 62.23 187.4519 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6316,7 +5754,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 38.1 182.88 0)
+			(at 54.61 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6327,7 +5765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 182.88 0)
+			(at 54.61 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6338,7 +5776,7 @@
 			)
 		)
 		(property "Description" "24V_DIAG_EN"
-			(at 43.18 182.88 0)
+			(at 59.69 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6754,85 +6192,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 130.81 182.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "3bd5507d-be78-474f-af80-dcad537e86e3")
-		(property "Reference" "TP36"
-			(at 133.35 184.9119 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 133.35 187.4519 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 125.73 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EEPROM_~{WC}"
-			(at 130.81 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90fe02ef-1306-40e7-bfee-d8bbf825b343")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 203.2 64.77 180)
 		(unit 1)
@@ -7006,7 +6365,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 91.44 168.91 180)
+		(at 82.55 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7017,7 +6376,7 @@
 		(fields_autoplaced yes)
 		(uuid "43cd7cb6-3181-47a5-8f77-8bd687c929e9")
 		(property "Reference" "TP29"
-			(at 93.98 170.9419 0)
+			(at 85.09 170.9419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7028,7 +6387,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 93.98 173.4819 0)
+			(at 85.09 173.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7039,7 +6398,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 86.36 168.91 0)
+			(at 77.47 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +6409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 168.91 0)
+			(at 77.47 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7061,7 +6420,7 @@
 			)
 		)
 		(property "Description" "FB"
-			(at 91.44 168.91 0)
+			(at 82.55 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,165 +6785,6 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 57.15 168.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "5190c74e-5c94-459c-8bdd-198a51e0d938")
-		(property "Reference" "TP24"
-			(at 59.69 170.9419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 59.69 173.4819 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 52.07 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDA"
-			(at 57.15 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d504befb-7ea4-44e8-a67f-08b3ac698bb3")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 171.45 119.38 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "543f8a5d-24cc-451c-98a5-e8963356386f")
-		(property "Reference" "#FLG04"
-			(at 173.355 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 175.26 119.3799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 171.45 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5aff341b-5950-4cad-a0ca-e3803a5af5de")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
 		(at 250.19 68.58 180)
 		(unit 1)
 		(body_style 1)
@@ -7742,7 +6942,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 80.01 168.91 180)
+		(at 71.12 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7753,7 +6953,7 @@
 		(fields_autoplaced yes)
 		(uuid "5e3ac561-5d6b-47b8-a66e-b19ee0f01307")
 		(property "Reference" "TP27"
-			(at 82.55 170.9419 0)
+			(at 73.66 170.9419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7764,7 +6964,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 82.55 173.4819 0)
+			(at 73.66 173.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7775,7 +6975,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 74.93 168.91 0)
+			(at 66.04 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,7 +6986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 168.91 0)
+			(at 66.04 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7797,7 +6997,7 @@
 			)
 		)
 		(property "Description" "VCC"
-			(at 80.01 168.91 0)
+			(at 71.12 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7892,85 +7092,6 @@
 			(project "telemetry-battery-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "#PWR066")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 116.84 182.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "682b590e-fdad-4d0d-99b1-fd109ada8771")
-		(property "Reference" "TP34"
-			(at 119.38 184.9119 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 119.38 187.4519 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 111.76 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "24V_SNS"
-			(at 116.84 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "803a0c70-5d89-47fa-af30-f90ffe5f6a3a")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP34")
 					(unit 1)
 				)
 			)
@@ -8520,84 +7641,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 134.62 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80ac5c26-d764-4c34-9b42-1a24b81707e1")
-		(property "Reference" "#PWR050"
-			(at 134.62 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 134.62 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 134.62 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dfb03ebf-b0f2-4d43-9422-e40d83261a27")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 186.69 142.24 0)
 		(mirror y)
@@ -8944,164 +7987,6 @@
 			(project "telemetry-battery-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 92.71 182.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "9a9127f0-70ad-46b5-a597-c28c3d3c3fa8")
-		(property "Reference" "TP31"
-			(at 95.25 184.9119 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 95.25 187.4519 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 87.63 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "~{ALCC}"
-			(at 92.71 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0931ae6-f957-4c0c-b1db-6116d222ed9a")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 68.58 168.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "9ad5746a-2ed8-4545-8c7c-5c76436cfbaf")
-		(property "Reference" "TP25"
-			(at 71.12 170.9419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Loop"
-			(at 71.12 173.4819 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
-			(at 63.5 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SCL"
-			(at 68.58 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1578188f-fbb8-4213-8fbd-407c1f38fc29")
-		)
-		(instances
-			(project "telemetry-battery-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -9644,7 +8529,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 43.18 168.91 180)
+		(at 57.15 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9655,7 +8540,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8ca75a0-3cd1-4e65-b76e-87a9e82e2259")
 		(property "Reference" "TP21"
-			(at 45.72 170.9419 0)
+			(at 59.69 170.9419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9666,7 +8551,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 45.72 173.4819 0)
+			(at 59.69 173.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9677,7 +8562,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 38.1 168.91 0)
+			(at 52.07 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9688,7 +8573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 168.91 0)
+			(at 52.07 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9699,7 +8584,7 @@
 			)
 		)
 		(property "Description" "EN_MODE"
-			(at 43.18 168.91 0)
+			(at 57.15 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10338,7 +9223,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 104.14 168.91 180)
+		(at 95.25 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10349,7 +9234,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca5aa894-44cb-476e-acfb-fb1063e1bec5")
 		(property "Reference" "TP39"
-			(at 106.68 170.9419 0)
+			(at 97.79 170.9419 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10360,7 +9245,7 @@
 			)
 		)
 		(property "Value" "Pad"
-			(at 106.68 173.4819 0)
+			(at 97.79 173.4819 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10371,7 +9256,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 99.06 168.91 0)
+			(at 90.17 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10382,7 +9267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 168.91 0)
+			(at 90.17 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10393,7 +9278,7 @@
 			)
 		)
 		(property "Description" "24V_NET"
-			(at 104.14 168.91 0)
+			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
