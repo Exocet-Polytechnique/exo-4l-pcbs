@@ -4185,6 +4185,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 167.64) (xy 118.11 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a46d046a-eecb-430f-81f3-71fdab3a172c")
+	)
+	(wire
+		(pts
 			(xy 78.74 44.45) (xy 96.52 44.45)
 		)
 		(stroke
@@ -4192,6 +4202,16 @@
 			(type default)
 		)
 		(uuid "a47d5f46-d0f3-48cb-a2fc-c27d231010c3")
+	)
+	(wire
+		(pts
+			(xy 107.95 168.91) (xy 107.95 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c012d6-cef6-467d-b5aa-9bda42f07ae5")
 	)
 	(wire
 		(pts
@@ -4942,6 +4962,16 @@
 			(justify right bottom)
 		)
 		(uuid "b8acca55-5785-4db5-ad0f-4c96c679ce24")
+	)
+	(label "ONE_WIRE"
+		(at 118.11 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c34c370b-a774-4f4c-8f8c-1d5d677a1809")
 	)
 	(label "SDA"
 		(at 207.01 130.81 180)
@@ -6437,6 +6467,85 @@
 			(project "telemetry-battery-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "TP29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 107.95 168.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4569a795-c13f-4fb6-9670-61e56722b16b")
+		(property "Reference" "TP61"
+			(at 110.49 170.9419 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Pad"
+			(at 110.49 173.4819 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 102.87 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V_NET"
+			(at 107.95 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7dadac0-66b3-4bad-949c-50ac3bb46596")
+		)
+		(instances
+			(project "telemetry-battery-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(reference "TP61")
 					(unit 1)
 				)
 			)
