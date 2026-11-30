@@ -6340,12 +6340,6 @@
 		(uuid "38203cc0-4535-4b99-aa1f-79e348f207bd")
 	)
 	(junction
-		(at 31.75 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a8dbe07-627b-44d3-9d72-f262e059ac99")
-	)
-	(junction
 		(at 260.35 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6376,12 +6370,6 @@
 		(uuid "631a0c2a-3797-4a66-bc54-f77cb85b03ba")
 	)
 	(junction
-		(at 63.5 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6640d03b-ae5b-4af7-8e52-bad43be1cd8c")
-	)
-	(junction
 		(at 49.53 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6406,10 +6394,10 @@
 		(uuid "78f8f58e-a551-4cd0-af6c-835c1891a990")
 	)
 	(junction
-		(at 58.42 82.55)
+		(at 63.5 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "802fd8d0-e784-496d-8e85-e86a312c5b1c")
+		(uuid "808a4040-9421-4c7e-be15-fffcdc23db2f")
 	)
 	(junction
 		(at 139.7 34.29)
@@ -6779,7 +6767,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 83.82) (xy 72.39 82.55)
+			(xy 76.2 83.82) (xy 76.2 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6849,7 +6837,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 26.67) (xy 31.75 26.67)
+			(xy 21.59 26.67) (xy 34.29 26.67)
 		)
 		(stroke
 			(width 0)
@@ -7069,16 +7057,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 83.82) (xy 58.42 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e4b229a-fbde-461d-b1e1-efe32393023c")
-	)
-	(wire
-		(pts
 			(xy 217.17 34.29) (xy 226.06 34.29)
 		)
 		(stroke
@@ -7089,7 +7067,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 82.55) (xy 58.42 82.55)
+			(xy 52.07 82.55) (xy 53.34 82.55)
 		)
 		(stroke
 			(width 0)
@@ -7486,16 +7464,6 @@
 			(type default)
 		)
 		(uuid "5998902e-2c84-45ef-907e-de32e23f1e1d")
-	)
-	(wire
-		(pts
-			(xy 31.75 26.67) (xy 21.59 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a6df07b-7d16-4df1-8837-a520478580a9")
 	)
 	(wire
 		(pts
@@ -8129,16 +8097,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 26.67) (xy 31.75 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac987a7f-3738-4d35-ac2a-af787a619d7d")
-	)
-	(wire
-		(pts
 			(xy 247.65 125.73) (xy 250.19 125.73)
 		)
 		(stroke
@@ -8179,6 +8137,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 82.55) (xy 63.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32575b5-5b48-46bf-9624-8e5935e8852e")
+	)
+	(wire
+		(pts
 			(xy 34.29 36.83) (xy 48.26 36.83)
 		)
 		(stroke
@@ -8189,7 +8157,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 92.71) (xy 72.39 91.44)
+			(xy 76.2 92.71) (xy 76.2 91.44)
 		)
 		(stroke
 			(width 0)
@@ -8256,16 +8224,6 @@
 			(type default)
 		)
 		(uuid "bf904f8f-80be-4edd-a398-396a445b8496")
-	)
-	(wire
-		(pts
-			(xy 72.39 82.55) (xy 67.31 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c329b026-a5df-4728-a486-13f2fd3acd79")
 	)
 	(wire
 		(pts
@@ -8459,6 +8417,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 82.55) (xy 76.2 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb740c17-e579-4267-ad35-53de02eb3072")
+	)
+	(wire
+		(pts
 			(xy 116.84 86.36) (xy 116.84 85.09)
 		)
 		(stroke
@@ -8606,16 +8574,6 @@
 			(type default)
 		)
 		(uuid "f95e3b15-0cb8-40cf-b038-7fb78dfc5d6b")
-	)
-	(wire
-		(pts
-			(xy 58.42 82.55) (xy 63.5 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb018d9b-5595-4e1d-a295-c56d011cd45f")
 	)
 	(wire
 		(pts
@@ -9424,84 +9382,6 @@
 			(project "hat01-rpi"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "067c25d3-1fc1-4da4-9e94-4b86d862a3ff")
-		(property "Reference" "#PWR043"
-			(at 58.42 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e88b2e82-1bd7-4536-956a-ac3e4c719da5")
-		)
-		(instances
-			(project "hat01-rpi"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -11038,7 +10918,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 58.42 87.63 0)
+		(at 57.15 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11048,7 +10928,7 @@
 		(dnp no)
 		(uuid "2ac457ae-ee69-4ec8-98b2-4ab5b7d7157f")
 		(property "Reference" "F1"
-			(at 52.832 85.598 0)
+			(at 55.118 88.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11059,7 +10939,7 @@
 			)
 		)
 		(property "Value" "Polyfuse"
-			(at 52.832 88.138 0)
+			(at 57.658 88.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11070,7 +10950,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 92.71 0)
+			(at 62.23 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11082,7 +10962,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 87.63 0)
+			(at 57.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,7 +10973,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 58.42 87.63 0)
+			(at 57.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13868,7 +13748,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 72.39 87.63 0)
+		(at 76.2 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13878,7 +13758,7 @@
 		(dnp no)
 		(uuid "66f8852e-e036-4c97-b11a-98c8360faa7d")
 		(property "Reference" "C11"
-			(at 76.2 85.4709 0)
+			(at 80.01 85.4709 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13889,7 +13769,7 @@
 			)
 		)
 		(property "Value" "100u"
-			(at 76.2 88.0109 0)
+			(at 80.01 88.0109 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13900,7 +13780,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 73.3552 91.44 0)
+			(at 77.1652 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13911,7 +13791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 87.63 0)
+			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13922,7 +13802,7 @@
 			)
 		)
 		(property "Description" "Bulk Capacitor"
-			(at 76.2 90.805 0)
+			(at 80.01 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13933,7 +13813,7 @@
 			)
 		)
 		(property "Net Label" ""
-			(at 72.39 87.63 0)
+			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15873,88 +15753,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:ESD5Zxx")
-		(at 31.75 36.83 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9f191768-ee3a-41aa-81ca-d7f2c7f476d7")
-		(property "Reference" "D10"
-			(at 34.29 35.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ESD5Zxx"
-			(at 34.29 38.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 27.305 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
-			(at 31.75 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diode, SOD-523"
-			(at 31.75 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8a766235-54e0-4b26-88f3-5bbb4562e3bd")
-		)
-		(pin "1"
-			(uuid "4dd6d661-065b-4f06-95da-631c1950d5de")
-		)
-		(instances
-			(project "hat01-rpi"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 207.01 22.86 0)
 		(unit 1)
@@ -16159,7 +15957,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 92.71 0)
+		(at 76.2 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16170,7 +15968,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7cb5878-5d08-4739-8a48-593e8c45e241")
 		(property "Reference" "#PWR039"
-			(at 72.39 99.06 0)
+			(at 76.2 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16181,7 +15979,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 97.79 0)
+			(at 76.2 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16191,7 +15989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 92.71 0)
+			(at 76.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16202,7 +16000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 92.71 0)
+			(at 76.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16213,7 +16011,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 92.71 0)
+			(at 76.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16349,7 +16147,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ae68797a-6f81-4286-8bd9-6071a17452bb")
 		(property "Reference" "D9"
 			(at 66.04 86.3599 90)
@@ -16363,7 +16160,7 @@
 			)
 		)
 		(property "Value" "ESD5Zxx"
-			(at 66.04 88.8999 90)
+			(at 65.024 88.392 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18768,84 +18565,6 @@
 			(project "hat01-rpi"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 31.75 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f78bab1b-2b1a-470e-8e3f-940d1fef5282")
-		(property "Reference" "#PWR044"
-			(at 31.75 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 31.75 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.75 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d8e814a4-d5ba-4d00-988b-f285dde7aa73")
-		)
-		(instances
-			(project "hat01-rpi"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
