@@ -1942,7 +1942,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 34.29) (xy 45.72 34.29)
+			(xy 34.29 34.29) (xy 57.15 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2242,7 +2242,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 24.13) (xy 45.72 24.13)
+			(xy 34.29 24.13) (xy 57.15 24.13)
 		)
 		(stroke
 			(width 0)
@@ -2282,7 +2282,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 19.05) (xy 45.72 19.05)
+			(xy 34.29 19.05) (xy 57.15 19.05)
 		)
 		(stroke
 			(width 0)
@@ -2502,7 +2502,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 21.59) (xy 45.72 21.59)
+			(xy 34.29 21.59) (xy 57.15 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2512,7 +2512,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 31.75) (xy 45.72 31.75)
+			(xy 34.29 31.75) (xy 57.15 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2532,7 +2532,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 29.21) (xy 45.72 29.21)
+			(xy 34.29 29.21) (xy 57.15 29.21)
 		)
 		(stroke
 			(width 0)
@@ -2561,7 +2561,7 @@
 		(uuid "0c1aef9f-f54b-4ef3-9d0a-e1ec36f0bed0")
 	)
 	(label "LED_2"
-		(at 45.72 31.75 180)
+		(at 57.15 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2571,7 +2571,7 @@
 		(uuid "22d10160-9089-40c0-8ff5-f28d1c759878")
 	)
 	(label "LED_1"
-		(at 45.72 29.21 180)
+		(at 57.15 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2601,7 +2601,7 @@
 		(uuid "703f37dc-e566-460d-b158-ddc0b89da7d1")
 	)
 	(label "BUTTON_3"
-		(at 45.72 24.13 180)
+		(at 57.15 24.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2611,7 +2611,7 @@
 		(uuid "900d0d79-6b6e-4b8d-aa93-b178f558ee1f")
 	)
 	(label "LED_3"
-		(at 45.72 34.29 180)
+		(at 57.15 34.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2651,7 +2651,7 @@
 		(uuid "d4432fea-4e4b-4a16-a9df-15eda3b9587a")
 	)
 	(label "BUTTON_1"
-		(at 45.72 19.05 180)
+		(at 57.15 19.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2661,7 +2661,7 @@
 		(uuid "e1f2197d-5eef-4c2e-9c84-2266a5642f67")
 	)
 	(label "BUTTON_2"
-		(at 45.72 21.59 180)
+		(at 57.15 21.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7435,7 +7435,7 @@
 		)
 		(pin "PA8" input
 			(at 34.29 19.05 0)
-			(uuid "ace34efd-95d4-4bd4-8c48-00e86954f20f")
+			(uuid "80775530-0767-4d1c-bfdb-fe9c84afd61f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7445,7 +7445,7 @@
 		)
 		(pin "PA9" input
 			(at 34.29 21.59 0)
-			(uuid "27ab12fa-06b2-41c6-a4af-29d57ed06585")
+			(uuid "31a7d299-7cfd-45e5-86e5-2f208e6b231e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7455,7 +7455,7 @@
 		)
 		(pin "PA10" input
 			(at 34.29 24.13 0)
-			(uuid "34fc8506-3460-431e-b46b-56bebf62c7f1")
+			(uuid "9aed497d-f6c2-47fb-bace-357f82dddf63")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7465,7 +7465,7 @@
 		)
 		(pin "PB11" output
 			(at 34.29 29.21 0)
-			(uuid "9b0ef379-3e41-4051-b0d5-6e7192c651c0")
+			(uuid "c554bbd4-4638-44f0-82d9-2c6618b427ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7475,7 +7475,7 @@
 		)
 		(pin "PB12" output
 			(at 34.29 31.75 0)
-			(uuid "fd367466-1079-4b9a-b56a-b5c4dab2e47d")
+			(uuid "cc1e6f69-d49e-4d66-9760-7c90b65233ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7485,7 +7485,7 @@
 		)
 		(pin "PB13" output
 			(at 34.29 34.29 0)
-			(uuid "e03cce6d-b311-4ef7-93da-54829ed2fd62")
+			(uuid "3982763e-b712-43d3-8bba-467f906b01d7")
 			(effects
 				(font
 					(size 1.27 1.27)
