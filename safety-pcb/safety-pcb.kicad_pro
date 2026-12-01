@@ -709,7 +709,7 @@
         "uuid": "4b4cf3aa-c94c-4150-b9c5-35049cd71136"
       }
     ],
-    "used_designators": "C21-27,D7-15,R9-37,J3-7,JP3,F3,TP21-47,U5-10,Q2-9",
+    "used_designators": "C21-27,D7-15,J3-7,R9-37,JP3,TP21-47,F3,U5-10,Q2-9",
     "variants": [
       {
         "name": "JLCPCB"

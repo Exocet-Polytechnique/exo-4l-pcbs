@@ -1892,318 +1892,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Screw_Terminal_01x04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Screw_Terminal_01x04"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "screw terminal"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Screw_Terminal_01x04_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 2.8702) (xy 0.3302 2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -4.7498) (xy 0.3302 -5.588)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 3.048) (xy 0.508 2.2098)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -4.572) (xy 0.508 -5.4102)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -5.08)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -5587,7 +5275,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 86.36) (xy 238.76 95.25)
+			(xy 238.76 90.17) (xy 238.76 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5604,16 +5292,6 @@
 			(type default)
 		)
 		(uuid "0a0d7823-9e8b-4a7c-ae12-b83aa82aa37c")
-	)
-	(wire
-		(pts
-			(xy 242.57 92.71) (xy 242.57 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b03c727-9363-41b5-8511-b0ee99a64e55")
 	)
 	(wire
 		(pts
@@ -5927,7 +5605,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 95.25) (xy 220.98 83.82)
+			(xy 220.98 95.25) (xy 220.98 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6127,7 +5805,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 83.82) (xy 245.11 83.82)
+			(xy 220.98 87.63) (xy 245.11 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6277,16 +5955,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 88.9) (xy 242.57 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45f1cfb0-c4a3-4b9e-ba77-774e50210c15")
-	)
-	(wire
-		(pts
 			(xy 81.28 181.61) (xy 81.28 179.07)
 		)
 		(stroke
@@ -6307,7 +5975,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 81.28) (xy 245.11 81.28)
+			(xy 242.57 85.09) (xy 245.11 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6747,7 +6415,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 78.74) (xy 242.57 81.28)
+			(xy 242.57 82.55) (xy 242.57 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6917,7 +6585,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 86.36) (xy 245.11 86.36)
+			(xy 238.76 90.17) (xy 245.11 90.17)
 		)
 		(stroke
 			(width 0)
@@ -7124,16 +6792,6 @@
 			(type default)
 		)
 		(uuid "ab487f0c-6a45-4a67-8283-5e3adbcde507")
-	)
-	(wire
-		(pts
-			(xy 245.11 92.71) (xy 242.57 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abe1d135-5a20-4d6d-a7ec-0d1224d7b4e7")
 	)
 	(wire
 		(pts
@@ -7965,17 +7623,6 @@
 		)
 		(uuid "fe6200ed-8f23-43cc-994d-57205b6884cd")
 	)
-	(hierarchical_label "+24V_CONTACTORS"
-		(shape output)
-		(at 245.11 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2e792cc2-e189-4dc9-bbe2-c88e4f250e4a")
-	)
 	(hierarchical_label "DMS_RESET"
 		(shape input)
 		(at 36.83 154.94 180)
@@ -8200,143 +7847,6 @@
 					(unit 1)
 					(variant
 						(name "JLCPCB")
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 250.19 86.36 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "016ef599-792e-474e-ba7b-25c7abbd8353")
-		(property "Reference" "J6"
-			(at 252.73 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x04"
-			(at 252.73 83.8201 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Exocet:Wuerth_Term_Blk_4pos_Side_Entry_5mm"
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR" "Wuerth Eletronik"
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "691137710004"
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 250.19 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "646c5929-5d2e-42bc-99e8-2e7c3b0b2d30")
-		)
-		(pin "4"
-			(uuid "b773dc0f-9331-481a-9a55-0b7e6dc5b702")
-		)
-		(pin "3"
-			(uuid "292fdc7f-244a-4c8e-97dd-74d23ffcd360")
-		)
-		(pin "1"
-			(uuid "1d9a95f1-02ce-4330-a0c8-a3c448a3f59e")
-		)
-		(instances
-			(project "safety-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/bdaef275-ff46-44af-a864-07824f40e762"
-					(reference "J6")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
 					)
 				)
 			)
@@ -10052,7 +9562,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 242.57 78.74 0)
+		(at 242.57 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10063,7 +9573,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a8b627f-8d95-428d-9715-c22f4ff8b599")
 		(property "Reference" "#PWR0107"
-			(at 242.57 82.55 0)
+			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10074,7 +9584,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 242.57 73.66 0)
+			(at 242.57 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10084,7 +9594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 78.74 0)
+			(at 242.57 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10095,7 +9605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 78.74 0)
+			(at 242.57 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10106,7 +9616,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 242.57 78.74 0)
+			(at 242.57 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12905,6 +12415,91 @@
 						(name "JLCPCB")
 						(dnp yes)
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 250.19 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55b91e62-5c52-4a03-82f6-22a07e0516d6")
+		(property "Reference" "J6"
+			(at 252.73 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x03"
+			(at 252.73 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 250.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a4134f9-86e8-4ccb-a806-4c2dec4daba2")
+		)
+		(pin "2"
+			(uuid "81815267-78a6-4666-b50d-677903cf1809")
+		)
+		(pin "3"
+			(uuid "60dbc5e1-9792-4efa-a72b-ccd0676577e2")
+		)
+		(instances
+			(project "safety-pcb"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/bdaef275-ff46-44af-a864-07824f40e762"
+					(reference "J6")
+					(unit 1)
 				)
 			)
 		)
