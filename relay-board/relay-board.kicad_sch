@@ -7,7 +7,7 @@
 	(title_block
 		(title "Main page")
 		(date "2026-12-05")
-		(rev "v1.1.0")
+		(rev "v1.2.0")
 	)
 	(lib_symbols
 		(symbol "Connector:DB25_Pins_MountingHoles"
