@@ -780,8 +780,8 @@
     ]
   ],
   "text_variables": {
-    "AUTHOR": "Daphné H.",
-    "CONTRIBUTORS": "Eliot F.",
+    "AUTHOR": "Eliot F.",
+    "CONTRIBUTORS": "Daphné H.",
     "PROJECT_CODE": "BRD01",
     "PROJECT_NAME": "Relay Board",
     "REVIEWERS": ""
