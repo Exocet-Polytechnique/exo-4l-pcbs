@@ -652,7 +652,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -752,7 +752,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BRAKING_RESISTOR")
+			(net "/OUTPUT_EN_7")
 			(pintype "passive")
 			(uuid "3617c410-40be-4da8-b41f-55d36592b76a")
 		)
@@ -831,7 +831,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -931,7 +931,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/AUXILIARY_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_8")
 			(pintype "passive")
 			(uuid "8b791d73-120d-4eb7-abf6-0a789ac460bf")
 		)
@@ -1010,7 +1010,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -1110,7 +1110,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/AUXILIARY_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_8")
 			(pintype "passive")
 			(uuid "6654adc0-be30-46ee-b49d-7e88b2414c68")
 		)
@@ -1193,7 +1193,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -1619,7 +1619,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -1719,7 +1719,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_3")
 			(pintype "passive")
 			(uuid "1fb2c958-8de1-4028-a80b-3a6874a1e2b8")
 		)
@@ -1798,7 +1798,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -2079,7 +2079,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -2369,7 +2369,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -2663,7 +2663,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -2912,7 +2912,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -3176,7 +3176,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -3276,7 +3276,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BOP_SWITCH")
+			(net "/OUTPUT_EN_1")
 			(pintype "passive")
 			(uuid "f0d8e020-ce37-4380-83e2-ef253e0a20a7")
 		)
@@ -3494,7 +3494,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -3717,7 +3717,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -4016,7 +4016,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -4233,7 +4233,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -4432,7 +4432,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -4696,7 +4696,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -4995,7 +4995,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -5172,7 +5172,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -5598,7 +5598,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -5777,7 +5777,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -5877,7 +5877,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_4")
 			(pintype "passive")
 			(uuid "9fd05a82-1c1b-4524-8581-343a23706ca6")
 		)
@@ -5956,7 +5956,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -6255,7 +6255,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -6458,7 +6458,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -6681,7 +6681,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -6781,7 +6781,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_5")
 			(pintype "passive")
 			(uuid "146ddae4-5369-452f-956f-acef0cc2a9e0")
 		)
@@ -6886,7 +6886,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -7150,7 +7150,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -7250,7 +7250,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_5")
 			(pintype "passive")
 			(uuid "7e17b167-099e-4e25-ab1e-bce18f2b3bf7")
 		)
@@ -7333,7 +7333,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -7759,7 +7759,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -7982,7 +7982,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -8181,7 +8181,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -8471,7 +8471,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -8735,7 +8735,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -9248,7 +9248,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/STORAGE_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_2")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "2b010c0a-a9d5-4982-8bd7-0468f32ed313")
@@ -9281,7 +9281,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_4")
 			(pinfunction "6_6")
 			(pintype "passive")
 			(uuid "ac98e3bf-07cf-4d2c-9bf5-46bd64f1c528")
@@ -9314,7 +9314,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_6")
 			(pinfunction "9_9")
 			(pintype "passive")
 			(uuid "2765d0a2-3489-4e36-8190-50c70465291b")
@@ -9347,7 +9347,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/AUXILIARY_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_8")
 			(pinfunction "12_12")
 			(pintype "passive")
 			(uuid "b8a50a51-c358-4f10-9b28-308b5c857926")
@@ -9369,7 +9369,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BOP_SWITCH")
+			(net "/OUTPUT_EN_1")
 			(pinfunction "P14_14")
 			(pintype "passive")
 			(uuid "01be4429-7601-4009-8a96-476ab506b23c")
@@ -9402,7 +9402,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_3")
 			(pinfunction "P17_17")
 			(pintype "passive")
 			(uuid "8333d945-bd07-47dc-80eb-857fd4e99c37")
@@ -9435,7 +9435,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_5")
 			(pinfunction "P20_20")
 			(pintype "passive")
 			(uuid "8b4a2f40-df04-4022-a782-0602d9811ef0")
@@ -9468,7 +9468,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BRAKING_RESISTOR")
+			(net "/OUTPUT_EN_7")
 			(pinfunction "P23_23")
 			(pintype "passive")
 			(uuid "9e4d02c3-b392-40d2-bce3-a62ae18c4cd6")
@@ -9582,7 +9582,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -9682,7 +9682,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BOP_SWITCH")
+			(net "/OUTPUT_EN_1")
 			(pintype "passive")
 			(uuid "35c40245-3170-4e0e-ad93-748fa1e912a8")
 		)
@@ -9761,7 +9761,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -9940,7 +9940,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -10040,7 +10040,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_4")
 			(pintype "passive")
 			(uuid "43b82908-2479-4efc-a3b2-940d4d5e3454")
 		)
@@ -10149,7 +10149,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -10485,7 +10485,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -10911,7 +10911,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -11011,7 +11011,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/STORAGE_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_2")
 			(pintype "passive")
 			(uuid "4298ddd5-8548-44e6-861a-7802b16a0be6")
 		)
@@ -11090,7 +11090,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -11349,7 +11349,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -11819,7 +11819,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -12018,7 +12018,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -12308,7 +12308,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -12616,7 +12616,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -12789,7 +12789,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -12889,7 +12889,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_6")
 			(pintype "passive")
 			(uuid "c5516c2e-2b75-4285-a8fb-56fee0cfaf4b")
 		)
@@ -12998,7 +12998,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -13247,7 +13247,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/Motor Precharge Stage 1/")
+		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -13541,7 +13541,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -13764,7 +13764,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -13864,7 +13864,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOTOR_PRECHARGE_STAGE_2")
+			(net "/OUTPUT_EN_6")
 			(pintype "passive")
 			(uuid "109983e8-4740-4561-a092-1e299a79cc9b")
 		)
@@ -13947,7 +13947,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -14373,7 +14373,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -14556,7 +14556,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -14982,7 +14982,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -15267,7 +15267,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/Motor Precharge Stage 2/")
+		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -15516,7 +15516,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -15780,7 +15780,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -15985,7 +15985,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -16253,7 +16253,7 @@
 		)
 		(property ki_fp_filters "Relay*DPDT*RT2*FormC*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/79529e45-b513-4a73-9f33-7a6d25477618")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -16705,7 +16705,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -16969,7 +16969,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -17148,7 +17148,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -17353,7 +17353,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -17617,7 +17617,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/9947843a-ba7e-478c-8228-fd54bc003bda")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -17796,7 +17796,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/8049d4a4-e00e-479c-b235-172725d233bb")
-		(sheetname "/Storage Battery Switch/")
+		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -17896,7 +17896,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/STORAGE_BATTERY_SWITCH")
+			(net "/OUTPUT_EN_2")
 			(pintype "passive")
 			(uuid "a905eaaa-f000-4e56-9497-3eb305ef9bad")
 		)
@@ -18019,7 +18019,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -18544,7 +18544,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/7362e1b3-17ff-4f93-9447-a036d7b95f91")
-		(sheetname "/Auxiliary Battery Switch/")
+		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -18808,7 +18808,7 @@
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/62b60d14-f35e-4bf5-872c-05606a9e6333")
-		(sheetname "/MPPT Precharge Stage 2/")
+		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -19198,7 +19198,7 @@
 		)
 		(property ki_fp_filters "D*DO?35*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/902925c2-6356-43c0-96ef-8e7a30e4f4be")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -19462,7 +19462,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/Braking Resistor Switch/")
+		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -19562,7 +19562,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BRAKING_RESISTOR")
+			(net "/OUTPUT_EN_7")
 			(pintype "passive")
 			(uuid "0b1ac115-2ed1-4a80-88ab-5a396cdb633d")
 		)
@@ -19671,7 +19671,7 @@
 		)
 		(property ki_fp_filters "TO?92*")
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/43ccbf74-fdc6-486a-9abd-d9f464005dac")
-		(sheetname "/BOP Switch/")
+		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -19894,7 +19894,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/9db38bd0-56a1-4b39-9789-996e8f9a7c58")
-		(sheetname "/MPPT Precharge Stage 1/")
+		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
 		(units
 			(unit
@@ -19994,7 +19994,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MPPT_PRECHARGE_STAGE_1")
+			(net "/OUTPUT_EN_3")
 			(pintype "passive")
 			(uuid "9b28f5e7-e35b-4244-b75a-99e8740de69c")
 		)
@@ -22027,7 +22027,7 @@
 			(justify top)
 		)
 	)
-	(gr_text "BOP"
+	(gr_text "Contactor/Relay 1"
 		(at 119.5 35 90)
 		(layer "F.SilkS")
 		(uuid "7191d776-5527-497a-8702-84cf2a2fbb39")
@@ -22038,7 +22038,7 @@
 			)
 		)
 	)
-	(gr_text "Storage Battery"
+	(gr_text "Contactor/Relay 2\n"
 		(at 119.5 52 90)
 		(layer "F.SilkS")
 		(uuid "252cc448-a1d8-426a-bd15-0d39e6814c6d")
@@ -22049,7 +22049,7 @@
 			)
 		)
 	)
-	(gr_text "MPPT Stage 1"
+	(gr_text "Contactor/Relay 3\n"
 		(at 119.5 69 90)
 		(layer "F.SilkS")
 		(uuid "4b328135-9d70-4bd2-9de6-c6c58dcfe828")
@@ -22060,7 +22060,7 @@
 			)
 		)
 	)
-	(gr_text "MPPT Stage 2"
+	(gr_text "Contactor/Relay 4"
 		(at 119.5 86 90)
 		(layer "F.SilkS")
 		(uuid "cee7cac2-d77c-49dd-be8b-9a48ec431f20")
@@ -22071,7 +22071,7 @@
 			)
 		)
 	)
-	(gr_text "Motor Stage 1"
+	(gr_text "Contactor/Relay 5"
 		(at 119.5 103 90)
 		(layer "F.SilkS")
 		(uuid "9032d7f0-d5ac-4118-aeb0-907da23a80b1")
@@ -22082,7 +22082,7 @@
 			)
 		)
 	)
-	(gr_text "Motor Stage 2"
+	(gr_text "Contactor/Relay 6"
 		(at 119.5 120 90)
 		(layer "F.SilkS")
 		(uuid "8a19e770-b24b-4e28-b1f1-e3b92099be3c")
@@ -22093,7 +22093,7 @@
 			)
 		)
 	)
-	(gr_text "Braking Resistor"
+	(gr_text "Contactor/Relay 7"
 		(at 119.5 137 90)
 		(layer "F.SilkS")
 		(uuid "4031ba1e-7b87-45eb-bde4-281789b80acf")
@@ -22104,7 +22104,7 @@
 			)
 		)
 	)
-	(gr_text "Auxiliary Battery"
+	(gr_text "Contactor/Relay 8"
 		(at 119.5 154 90)
 		(layer "F.SilkS")
 		(uuid "2250a134-5c1b-4140-92df-e34c187f00d1")
@@ -22395,54 +22395,6 @@
 		(uuid "ffa2ceb4-de92-4512-8983-f21465c85f09")
 	)
 	(segment
-		(start 44.5 139.25)
-		(end 47.83 142.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "34e42187-ccd7-4177-a777-5de9461b4911")
-	)
-	(segment
-		(start 38 103.96)
-		(end 42.71 103.96)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "46e0d3d2-840d-49c3-9325-7b0ddb286552")
-	)
-	(segment
-		(start 42.71 103.96)
-		(end 44.5 105.75)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "5be8dcb5-7806-4dee-b220-5199b667136f")
-	)
-	(segment
-		(start 54.81 142.58)
-		(end 50 142.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "88d86a0e-9908-4077-abaa-56edb741e9f5")
-	)
-	(segment
-		(start 47.83 142.58)
-		(end 50 142.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "e021d5a8-1ba1-4532-8be3-962e380f0cab")
-	)
-	(segment
-		(start 44.5 105.75)
-		(end 44.5 139.25)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BRAKING_RESISTOR")
-		(uuid "e5878d18-eb24-476c-bc70-fb5e6aa43f60")
-	)
-	(segment
 		(start 50 132.42)
 		(end 54.81 132.42)
 		(width 0.4)
@@ -22465,46 +22417,6 @@
 		(layer "B.Cu")
 		(net "Net-(R19-Pad2)")
 		(uuid "b2d3bdbc-efbe-450d-94d1-91b63473aa16")
-	)
-	(segment
-		(start 54.81 159.58)
-		(end 50 159.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/AUXILIARY_BATTERY_SWITCH")
-		(uuid "0195ce96-2d6d-4566-b134-df26ad053ed1")
-	)
-	(segment
-		(start 43 110.275)
-		(end 43 155.5)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/AUXILIARY_BATTERY_SWITCH")
-		(uuid "130285c1-ddac-4d13-a43d-505adf82a332")
-	)
-	(segment
-		(start 40.84 108.115)
-		(end 43 110.275)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/AUXILIARY_BATTERY_SWITCH")
-		(uuid "63ae1e35-e0fb-430f-88cf-5f5660eb71a1")
-	)
-	(segment
-		(start 47.08 159.58)
-		(end 50 159.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/AUXILIARY_BATTERY_SWITCH")
-		(uuid "7c2a3af1-ad26-4cbc-b606-bb19c6f6f6a2")
-	)
-	(segment
-		(start 43 155.5)
-		(end 47.08 159.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/AUXILIARY_BATTERY_SWITCH")
-		(uuid "e728f684-a4f2-4560-b072-18860710a817")
 	)
 	(segment
 		(start 50 149.42)
@@ -23235,46 +23147,6 @@
 		(uuid "fd51822f-76dc-4c26-893c-85e2a45edb5a")
 	)
 	(segment
-		(start 54.81 74.58)
-		(end 50 74.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_1")
-		(uuid "3e7231cd-069c-472e-8ab1-adceba24bb9a")
-	)
-	(segment
-		(start 44.66 87.34)
-		(end 47.25 84.75)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_1")
-		(uuid "8b598aef-badd-419d-95e1-ef68c3e253e5")
-	)
-	(segment
-		(start 38 87.34)
-		(end 44.66 87.34)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_1")
-		(uuid "b82646b8-e3ff-435a-9a25-28d22eea5a66")
-	)
-	(segment
-		(start 47.25 77.33)
-		(end 50 74.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_1")
-		(uuid "c075f4cd-ad31-4268-9c0f-65777c87393e")
-	)
-	(segment
-		(start 47.25 84.75)
-		(end 47.25 77.33)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_1")
-		(uuid "ccbad5d2-cc4a-4903-b350-7bbd37666c84")
-	)
-	(segment
 		(start 50 64.42)
 		(end 54.81 64.42)
 		(width 0.4)
@@ -23803,54 +23675,6 @@
 		(uuid "e4d9d4dc-376c-44cc-b050-acd5ad3825a2")
 	)
 	(segment
-		(start 54.81 40.58)
-		(end 50 40.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "1ecc7473-1d17-4205-99b1-5e24e155ff8f")
-	)
-	(segment
-		(start 50 40.58)
-		(end 47.92 40.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "28401348-c69c-4578-97e3-9de0accf463b")
-	)
-	(segment
-		(start 44.8 77.2)
-		(end 42.97 79.03)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "30aab2bd-b26f-4894-bd8d-78fbf9281705")
-	)
-	(segment
-		(start 44.8 43.7)
-		(end 44.8 77.2)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "3c21108f-8159-481b-81b2-ee9d35de9cd7")
-	)
-	(segment
-		(start 42.97 79.03)
-		(end 38 79.03)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "b78762ae-2927-4a6f-8730-ad169f785b28")
-	)
-	(segment
-		(start 47.92 40.58)
-		(end 44.8 43.7)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/BOP_SWITCH")
-		(uuid "ee8e6d2a-dbec-46d0-b54f-11eae959dd69")
-	)
-	(segment
 		(start 71.08 100.65)
 		(end 72 99.73)
 		(width 0.4)
@@ -24059,30 +23883,6 @@
 		(uuid "a42db23a-ec4d-45fa-aa4c-74cf467a1002")
 	)
 	(segment
-		(start 54.81 91.58)
-		(end 50 91.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_2")
-		(uuid "9d624195-36de-458b-a94a-2fd1ebf40456")
-	)
-	(segment
-		(start 40.925 91.58)
-		(end 50 91.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_2")
-		(uuid "b2dad482-55cf-4d54-bcb5-bd3544d1a123")
-	)
-	(segment
-		(start 40.84 91.495)
-		(end 40.925 91.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MPPT_PRECHARGE_STAGE_2")
-		(uuid "bbd8154d-e419-4e22-8b9f-1ca9eb2a7c23")
-	)
-	(segment
 		(start 54.81 81.42)
 		(end 50 81.42)
 		(width 0.4)
@@ -24177,70 +23977,6 @@
 		(layer "F.Cu")
 		(net "Net-(Q4-B)")
 		(uuid "cda14c0d-faab-4d31-9f9f-68320a668bef")
-	)
-	(segment
-		(start 54.81 108.58)
-		(end 50 108.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "130479d8-4e7e-43fb-a9f5-fe94f169922b")
-	)
-	(segment
-		(start 49.08 108.58)
-		(end 50 108.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "1793b816-9f72-427d-aef0-de045dfb83c3")
-	)
-	(segment
-		(start 47.25 106.75)
-		(end 49.08 108.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "1913dd43-3eaa-4331-ae9f-9f41c711b63e")
-	)
-	(segment
-		(start 47.25 100.25)
-		(end 47.25 106.75)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "955953dd-3525-4429-b6f6-9d5e9a210c83")
-	)
-	(segment
-		(start 43.25 96.25)
-		(end 47.25 100.25)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "a7349296-7fa5-4376-a6f4-b7d209196f0a")
-	)
-	(via
-		(at 43.25 96.25)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "60825014-9732-458d-a9f2-42e689d55163")
-	)
-	(segment
-		(start 38 95.65)
-		(end 42.65 95.65)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "47236f59-6d1e-41df-afcb-89943e218bb0")
-	)
-	(segment
-		(start 42.65 95.65)
-		(end 43.25 96.25)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_1")
-		(uuid "efdfe7b7-3e9b-4f86-961c-1ebaad6a51c5")
 	)
 	(segment
 		(start 50 98.42)
@@ -24611,102 +24347,6 @@
 		(uuid "eb0b4b16-2881-4531-bc39-42120d5b44aa")
 	)
 	(segment
-		(start 54.81 57.58)
-		(end 50 57.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/STORAGE_BATTERY_SWITCH")
-		(uuid "5f348213-7ee1-463c-ae70-48595ca8729a")
-	)
-	(segment
-		(start 46 78.025)
-		(end 46 60)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/STORAGE_BATTERY_SWITCH")
-		(uuid "83a75f17-9ced-4975-8080-1eb620220e11")
-	)
-	(segment
-		(start 46 60)
-		(end 48.42 57.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/STORAGE_BATTERY_SWITCH")
-		(uuid "9eb3448c-6c56-444d-99f6-a784918f166a")
-	)
-	(segment
-		(start 40.84 83.185)
-		(end 46 78.025)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/STORAGE_BATTERY_SWITCH")
-		(uuid "ca852567-f2ab-4cf6-8fa7-80d1138aba38")
-	)
-	(segment
-		(start 48.42 57.58)
-		(end 50 57.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/STORAGE_BATTERY_SWITCH")
-		(uuid "d8472253-33b5-455c-92b9-b31c299c306c")
-	)
-	(segment
-		(start 40.84 99.805)
-		(end 40.84 99.84)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "000dc3b8-fd89-4032-b47c-a2beb44c027c")
-	)
-	(segment
-		(start 43.805 99.805)
-		(end 40.84 99.805)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "0d023906-e1d4-44ea-9dcd-d446c49e9cbc")
-	)
-	(segment
-		(start 54.81 125.58)
-		(end 50 125.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "7e11eeb3-229d-4a73-a7e5-61632800e482")
-	)
-	(segment
-		(start 48.08 125.58)
-		(end 45.75 123.25)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "834efb12-787e-4980-8897-cc1f4dc9f113")
-	)
-	(segment
-		(start 45.75 123.25)
-		(end 45.75 101.75)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "9d9924e2-ae75-44c5-aaae-123cde0294d6")
-	)
-	(segment
-		(start 50 125.58)
-		(end 48.08 125.58)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "ca240c89-b2dc-4aae-b352-9e89ff57440a")
-	)
-	(segment
-		(start 45.75 101.75)
-		(end 43.805 99.805)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/MOTOR_PRECHARGE_STAGE_2")
-		(uuid "ffaa186f-5f59-402a-a0f5-f29d0e577063")
-	)
-	(segment
 		(start 71.08 66.65)
 		(end 72 65.73)
 		(width 0.4)
@@ -24897,6 +24537,366 @@
 		(layer "F.Cu")
 		(net "Net-(Q1-B)")
 		(uuid "f9be12d4-352b-4ef0-8b69-b6ef867bb299")
+	)
+	(segment
+		(start 54.81 40.58)
+		(end 50 40.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "1ecc7473-1d17-4205-99b1-5e24e155ff8f")
+	)
+	(segment
+		(start 50 40.58)
+		(end 47.92 40.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "28401348-c69c-4578-97e3-9de0accf463b")
+	)
+	(segment
+		(start 44.8 77.2)
+		(end 42.97 79.03)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "30aab2bd-b26f-4894-bd8d-78fbf9281705")
+	)
+	(segment
+		(start 44.8 43.7)
+		(end 44.8 77.2)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "3c21108f-8159-481b-81b2-ee9d35de9cd7")
+	)
+	(segment
+		(start 42.97 79.03)
+		(end 38 79.03)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "b78762ae-2927-4a6f-8730-ad169f785b28")
+	)
+	(segment
+		(start 47.92 40.58)
+		(end 44.8 43.7)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_1")
+		(uuid "ee8e6d2a-dbec-46d0-b54f-11eae959dd69")
+	)
+	(segment
+		(start 40.84 99.805)
+		(end 40.84 99.84)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "000dc3b8-fd89-4032-b47c-a2beb44c027c")
+	)
+	(segment
+		(start 43.805 99.805)
+		(end 40.84 99.805)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "0d023906-e1d4-44ea-9dcd-d446c49e9cbc")
+	)
+	(segment
+		(start 54.81 125.58)
+		(end 50 125.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "7e11eeb3-229d-4a73-a7e5-61632800e482")
+	)
+	(segment
+		(start 48.08 125.58)
+		(end 45.75 123.25)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "834efb12-787e-4980-8897-cc1f4dc9f113")
+	)
+	(segment
+		(start 45.75 123.25)
+		(end 45.75 101.75)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "9d9924e2-ae75-44c5-aaae-123cde0294d6")
+	)
+	(segment
+		(start 50 125.58)
+		(end 48.08 125.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "ca240c89-b2dc-4aae-b352-9e89ff57440a")
+	)
+	(segment
+		(start 45.75 101.75)
+		(end 43.805 99.805)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_6")
+		(uuid "ffaa186f-5f59-402a-a0f5-f29d0e577063")
+	)
+	(segment
+		(start 54.81 57.58)
+		(end 50 57.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_2")
+		(uuid "5f348213-7ee1-463c-ae70-48595ca8729a")
+	)
+	(segment
+		(start 46 78.025)
+		(end 46 60)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_2")
+		(uuid "83a75f17-9ced-4975-8080-1eb620220e11")
+	)
+	(segment
+		(start 46 60)
+		(end 48.42 57.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_2")
+		(uuid "9eb3448c-6c56-444d-99f6-a784918f166a")
+	)
+	(segment
+		(start 40.84 83.185)
+		(end 46 78.025)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_2")
+		(uuid "ca852567-f2ab-4cf6-8fa7-80d1138aba38")
+	)
+	(segment
+		(start 48.42 57.58)
+		(end 50 57.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_2")
+		(uuid "d8472253-33b5-455c-92b9-b31c299c306c")
+	)
+	(segment
+		(start 54.81 74.58)
+		(end 50 74.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_3")
+		(uuid "3e7231cd-069c-472e-8ab1-adceba24bb9a")
+	)
+	(segment
+		(start 44.66 87.34)
+		(end 47.25 84.75)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_3")
+		(uuid "8b598aef-badd-419d-95e1-ef68c3e253e5")
+	)
+	(segment
+		(start 38 87.34)
+		(end 44.66 87.34)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_3")
+		(uuid "b82646b8-e3ff-435a-9a25-28d22eea5a66")
+	)
+	(segment
+		(start 47.25 77.33)
+		(end 50 74.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_3")
+		(uuid "c075f4cd-ad31-4268-9c0f-65777c87393e")
+	)
+	(segment
+		(start 47.25 84.75)
+		(end 47.25 77.33)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_3")
+		(uuid "ccbad5d2-cc4a-4903-b350-7bbd37666c84")
+	)
+	(segment
+		(start 54.81 108.58)
+		(end 50 108.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "130479d8-4e7e-43fb-a9f5-fe94f169922b")
+	)
+	(segment
+		(start 49.08 108.58)
+		(end 50 108.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "1793b816-9f72-427d-aef0-de045dfb83c3")
+	)
+	(segment
+		(start 47.25 106.75)
+		(end 49.08 108.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "1913dd43-3eaa-4331-ae9f-9f41c711b63e")
+	)
+	(segment
+		(start 47.25 100.25)
+		(end 47.25 106.75)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "955953dd-3525-4429-b6f6-9d5e9a210c83")
+	)
+	(segment
+		(start 43.25 96.25)
+		(end 47.25 100.25)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "a7349296-7fa5-4376-a6f4-b7d209196f0a")
+	)
+	(via
+		(at 43.25 96.25)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "60825014-9732-458d-a9f2-42e689d55163")
+	)
+	(segment
+		(start 38 95.65)
+		(end 42.65 95.65)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "47236f59-6d1e-41df-afcb-89943e218bb0")
+	)
+	(segment
+		(start 42.65 95.65)
+		(end 43.25 96.25)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "/OUTPUT_EN_5")
+		(uuid "efdfe7b7-3e9b-4f86-961c-1ebaad6a51c5")
+	)
+	(segment
+		(start 44.5 139.25)
+		(end 47.83 142.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "34e42187-ccd7-4177-a777-5de9461b4911")
+	)
+	(segment
+		(start 38 103.96)
+		(end 42.71 103.96)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "46e0d3d2-840d-49c3-9325-7b0ddb286552")
+	)
+	(segment
+		(start 42.71 103.96)
+		(end 44.5 105.75)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "5be8dcb5-7806-4dee-b220-5199b667136f")
+	)
+	(segment
+		(start 54.81 142.58)
+		(end 50 142.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "88d86a0e-9908-4077-abaa-56edb741e9f5")
+	)
+	(segment
+		(start 47.83 142.58)
+		(end 50 142.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "e021d5a8-1ba1-4532-8be3-962e380f0cab")
+	)
+	(segment
+		(start 44.5 105.75)
+		(end 44.5 139.25)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_7")
+		(uuid "e5878d18-eb24-476c-bc70-fb5e6aa43f60")
+	)
+	(segment
+		(start 54.81 91.58)
+		(end 50 91.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_4")
+		(uuid "9d624195-36de-458b-a94a-2fd1ebf40456")
+	)
+	(segment
+		(start 40.925 91.58)
+		(end 50 91.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_4")
+		(uuid "b2dad482-55cf-4d54-bcb5-bd3544d1a123")
+	)
+	(segment
+		(start 40.84 91.495)
+		(end 40.925 91.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_4")
+		(uuid "bbd8154d-e419-4e22-8b9f-1ca9eb2a7c23")
+	)
+	(segment
+		(start 54.81 159.58)
+		(end 50 159.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_8")
+		(uuid "0195ce96-2d6d-4566-b134-df26ad053ed1")
+	)
+	(segment
+		(start 43 110.275)
+		(end 43 155.5)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_8")
+		(uuid "130285c1-ddac-4d13-a43d-505adf82a332")
+	)
+	(segment
+		(start 40.84 108.115)
+		(end 43 110.275)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_8")
+		(uuid "63ae1e35-e0fb-430f-88cf-5f5660eb71a1")
+	)
+	(segment
+		(start 47.08 159.58)
+		(end 50 159.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_8")
+		(uuid "7c2a3af1-ad26-4cbc-b606-bb19c6f6f6a2")
+	)
+	(segment
+		(start 43 155.5)
+		(end 47.08 159.58)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/OUTPUT_EN_8")
+		(uuid "e728f684-a4f2-4560-b072-18860710a817")
 	)
 	(zone
 		(net "GND")

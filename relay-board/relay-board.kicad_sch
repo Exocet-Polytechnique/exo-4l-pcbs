@@ -2362,7 +2362,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 43.18) (xy 238.76 43.18)
+			(xy 219.71 43.18) (xy 238.76 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2416,7 +2416,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 93.98) (xy 238.76 93.98)
+			(xy 219.71 93.98) (xy 238.76 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2426,7 +2426,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 93.98) (xy 35.56 93.98)
+			(xy 88.9 93.98) (xy 54.61 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2436,7 +2436,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 86.36) (xy 35.56 86.36)
+			(xy 88.9 86.36) (xy 54.61 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2468,7 +2468,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 116.84) (xy 35.56 116.84)
+			(xy 88.9 116.84) (xy 54.61 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2532,7 +2532,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 55.88) (xy 238.76 55.88)
+			(xy 219.71 55.88) (xy 238.76 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2585,7 +2585,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 119.38) (xy 238.76 119.38)
+			(xy 219.71 119.38) (xy 238.76 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2639,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 106.68) (xy 238.76 106.68)
+			(xy 219.71 106.68) (xy 238.76 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2649,7 +2649,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 68.58) (xy 238.76 68.58)
+			(xy 219.71 68.58) (xy 238.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2692,7 +2692,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 132.08) (xy 35.56 132.08)
+			(xy 88.9 132.08) (xy 54.61 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2757,7 +2757,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 81.28) (xy 238.76 81.28)
+			(xy 219.71 81.28) (xy 238.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2789,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 30.48) (xy 238.76 30.48)
+			(xy 219.71 30.48) (xy 238.76 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2831,7 +2831,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 78.74) (xy 35.56 78.74)
+			(xy 88.9 78.74) (xy 54.61 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2852,7 +2852,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 124.46) (xy 35.56 124.46)
+			(xy 88.9 124.46) (xy 54.61 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2905,7 +2905,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 109.22) (xy 35.56 109.22)
+			(xy 88.9 109.22) (xy 54.61 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2937,7 +2937,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 101.6) (xy 35.56 101.6)
+			(xy 88.9 101.6) (xy 54.61 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2956,8 +2956,8 @@
 		)
 		(uuid "fd99907e-672b-40b5-844b-309afba4629d")
 	)
-	(label "BRAKING_RESISTOR"
-		(at 207.01 106.68 0)
+	(label "OUTPUT_EN_7"
+		(at 219.71 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2966,8 +2966,8 @@
 		)
 		(uuid "05cef2c7-7378-46f9-8dc2-2266fb58956b")
 	)
-	(label "BOP_SWITCH"
-		(at 207.01 30.48 0)
+	(label "OUTPUT_EN_1"
+		(at 219.71 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2976,8 +2976,8 @@
 		)
 		(uuid "1baf101e-bd81-435a-a0f0-7d377061e325")
 	)
-	(label "MOTOR_PRECHARGE_STAGE_2"
-		(at 35.56 116.84 0)
+	(label "OUTPUT_EN_6"
+		(at 54.61 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2986,8 +2986,8 @@
 		)
 		(uuid "30353e23-8d90-47e0-9cfd-5e536dfaf067")
 	)
-	(label "MPPT_PRECHARGE_STAGE_1"
-		(at 35.56 93.98 0)
+	(label "OUTPUT_EN_3"
+		(at 54.61 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2996,8 +2996,8 @@
 		)
 		(uuid "3aa37e72-0e65-402e-999b-0e7c4bcaedc3")
 	)
-	(label "STORAGE_BATTERY_SWITCH"
-		(at 207.01 43.18 0)
+	(label "OUTPUT_EN_2"
+		(at 219.71 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3006,8 +3006,8 @@
 		)
 		(uuid "3b319b38-66b4-4993-af3d-1e623272a405")
 	)
-	(label "AUXILIARY_BATTERY_SWITCH"
-		(at 207.01 119.38 0)
+	(label "OUTPUT_EN_8"
+		(at 219.71 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3016,8 +3016,8 @@
 		)
 		(uuid "540347af-1482-464c-aaae-8ff4ee8a99bd")
 	)
-	(label "MPPT_PRECHARGE_STAGE_2"
-		(at 35.56 101.6 0)
+	(label "OUTPUT_EN_4"
+		(at 54.61 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3026,8 +3026,8 @@
 		)
 		(uuid "6492487a-e178-4937-aefb-622db326854c")
 	)
-	(label "AUXILIARY_BATTERY_SWITCH"
-		(at 35.56 132.08 0)
+	(label "OUTPUT_EN_8"
+		(at 54.61 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3036,8 +3036,8 @@
 		)
 		(uuid "69178ba3-a58f-446e-bb43-3c33fb65047c")
 	)
-	(label "MPPT_PRECHARGE_STAGE_1"
-		(at 207.01 55.88 0)
+	(label "OUTPUT_EN_3"
+		(at 219.71 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3046,8 +3046,8 @@
 		)
 		(uuid "773b328c-5f63-465e-876f-9e0abdef3cb5")
 	)
-	(label "MPPT_PRECHARGE_STAGE_2"
-		(at 207.01 68.58 0)
+	(label "OUTPUT_EN_4"
+		(at 219.71 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3056,8 +3056,8 @@
 		)
 		(uuid "7a9dc9ae-34dc-442e-a138-a73fda065f55")
 	)
-	(label "MOTOR_PRECHARGE_STAGE_1"
-		(at 207.01 81.28 0)
+	(label "OUTPUT_EN_5"
+		(at 219.71 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3066,8 +3066,8 @@
 		)
 		(uuid "9565247e-b43b-44cc-8ce6-4a15c2eccd94")
 	)
-	(label "BRAKING_RESISTOR"
-		(at 35.56 124.46 0)
+	(label "OUTPUT_EN_7"
+		(at 54.61 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3076,8 +3076,8 @@
 		)
 		(uuid "a74686ed-d381-4ebc-87e6-a068d29a8f0d")
 	)
-	(label "BOP_SWITCH"
-		(at 35.56 78.74 0)
+	(label "OUTPUT_EN_1"
+		(at 54.61 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3086,8 +3086,8 @@
 		)
 		(uuid "d2001e41-7c17-4bf6-b999-22b3491477a0")
 	)
-	(label "MOTOR_PRECHARGE_STAGE_2"
-		(at 207.01 93.98 0)
+	(label "OUTPUT_EN_6"
+		(at 219.71 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3096,8 +3096,8 @@
 		)
 		(uuid "d4148042-765f-4f19-a29b-d13fa3bf5663")
 	)
-	(label "MOTOR_PRECHARGE_STAGE_1"
-		(at 35.56 109.22 0)
+	(label "OUTPUT_EN_5"
+		(at 54.61 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3106,8 +3106,8 @@
 		)
 		(uuid "ecd5451e-1716-4d9e-856f-4289c658e01b")
 	)
-	(label "STORAGE_BATTERY_SWITCH"
-		(at 35.56 86.36 0)
+	(label "OUTPUT_EN_2"
+		(at 54.61 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4635,7 +4635,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "10dd0859-495d-4110-a14e-b8722b710697")
-		(property "Sheetname" "Braking Resistor Switch"
+		(property "Sheetname" "Relay Module 7"
 			(at 238.76 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4691,7 +4691,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2943c9ec-88d5-4c06-b460-8d9236eed70d")
-		(property "Sheetname" "MPPT Precharge Stage 2"
+		(property "Sheetname" "Relay Module 4"
 			(at 238.76 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,7 +4747,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6")
-		(property "Sheetname" "Auxiliary Battery Switch"
+		(property "Sheetname" "Relay Module 8"
 			(at 238.76 116.1284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4803,7 +4803,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "65989d85-0060-4114-b0c4-fc52f8337eb4")
-		(property "Sheetname" "BOP Switch"
+		(property "Sheetname" "Relay Module 1"
 			(at 238.76 27.2284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +4859,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "7f3667be-7854-4a3b-9a02-7c0a9df0ae94")
-		(property "Sheetname" "Motor Precharge Stage 2"
+		(property "Sheetname" "Relay Module 6"
 			(at 238.76 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4915,7 +4915,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "93dff5de-cf8d-4d72-afeb-69b52fb8c324")
-		(property "Sheetname" "MPPT Precharge Stage 1"
+		(property "Sheetname" "Relay Module 3"
 			(at 238.76 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,7 +4971,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "bb3ccbc0-0f13-4d70-9f71-043dbe207865")
-		(property "Sheetname" "Storage Battery Switch"
+		(property "Sheetname" "Relay Module 2"
 			(at 238.76 39.9284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5027,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c2b7cf2b-7ea7-485a-82ca-314c8ae79b50")
-		(property "Sheetname" "Motor Precharge Stage 1"
+		(property "Sheetname" "Relay Module 5"
 			(at 238.76 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
