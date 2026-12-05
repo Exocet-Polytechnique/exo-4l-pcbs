@@ -3903,6 +3903,17 @@
 				)
 			)
 		)
+		(property "MPN" "RA25P"
+			(at 96.52 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "22"
 			(uuid "47a1ab18-7ffa-4382-8c7d-e1940a9139ac")
 		)
