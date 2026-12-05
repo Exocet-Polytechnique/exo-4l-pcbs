@@ -3900,7 +3900,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Exocet:Wurth_Term_Blk_2pos_Side_Entry_5mm"
+		(property "Footprint" "Exocet:TerminalBlock_Wuerth_2pos_Side_Entry_5mm"
 			(at 123.19 55.88 0)
 			(hide yes)
 			(show_name no)
