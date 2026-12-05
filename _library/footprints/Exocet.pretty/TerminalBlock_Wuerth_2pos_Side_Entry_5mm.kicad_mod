@@ -8,7 +8,7 @@
 		(at 0 -4.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "56e73456-3017-48ee-9d59-da9e1f79a27a")
+		(uuid "58af119e-b56e-46a7-bdcc-fd0087f97573")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "9167b1f1-22a1-4647-acd8-9b283352bf4f")
+		(uuid "4c14a054-1f6c-4cc2-a505-4c5889a5a61c")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ac71688-f8b4-49f4-8b9e-68aac5c35773")
+		(uuid "c7197890-f077-4d4b-bddf-2ba6d223ee5b")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1e702fb1-124a-418b-8b6b-7d92193795ac")
+		(uuid "d20a2152-a8c1-4bd3-8778-4047b7c1e9e2")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8a0da114-1e71-4e15-96c1-2a9f5e054d47")
+		(uuid "71901a20-e156-41e5-be53-f0c17acf7cb8")
 	)
 	(fp_line
 		(start -5 4)
@@ -74,7 +74,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "88f6e865-1df4-48cd-9ccd-da53487c950c")
+		(uuid "1d913e6c-7460-4213-ab5c-610ff1b964c9")
 	)
 	(fp_line
 		(start 5 -3.5)
@@ -84,7 +84,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f799383f-65b6-426b-8dfa-59d2c0052567")
+		(uuid "e20c1369-a988-48cb-9ca5-a45d79d6d1ad")
 	)
 	(fp_line
 		(start 5 4)
@@ -94,7 +94,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "53c922f1-947f-454c-b688-3a402b66aedc")
+		(uuid "f7e3e48d-4bd0-4348-b419-6a81c89cb702")
 	)
 	(fp_poly
 		(pts
@@ -106,7 +106,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "b84593d1-850e-40de-973b-46db41790c54")
+		(uuid "f9e585f5-d691-4b18-a6b9-b96e9078f90c")
 	)
 	(fp_rect
 		(start -5.2 -3.7)
@@ -117,13 +117,13 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "3d5d9e74-03c4-4362-ae93-a913494371d5")
+		(uuid "3d662e7e-ccdc-48cb-af2e-99d116cc4f15")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "d4bab469-cb73-489b-8f0a-3c23a0045370")
+		(uuid "d9135ff7-744b-4a35-8a17-75864e979e3b")
 		(effects
 			(font
 				(size 1 1)
@@ -138,7 +138,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
-		(uuid "3ea40068-08d0-44a2-94c0-0659ddfad3ea")
+		(uuid "0faf1d0e-6e55-4b5e-b25a-7b9daa8e4d40")
 	)
 	(pad "2" thru_hole circle
 		(at 2.5 0)
@@ -146,10 +146,10 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ad33b0f9-18bc-47d4-be75-baa952f13993")
+		(uuid "d0464c66-750e-40fb-bbec-bf17715d0fe6")
 	)
 	(embedded_fonts no)
-	(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+	(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 		(offset
 			(xyz -5 -4 0)
 		)

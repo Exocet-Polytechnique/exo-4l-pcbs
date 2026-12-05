@@ -44,3 +44,6 @@ fp-info-cache
 
 # _Place Footprints_ plugin files
 *place_footprints.*
+
+# Exported 3d models
+*.step

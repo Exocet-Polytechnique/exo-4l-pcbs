@@ -588,15 +588,26 @@
 			(uuid "90b9f438-b424-42ca-8ad5-011c29f5fd89")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../_library/3d-models/FuseHolders/Littelfuse/Fuseholder_Clip-5x20mm_Littelfuse_111_Single.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 20.85 -2.5 0.25)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
+			)
+		)
+		(model "${KIPRJMOD}/../_library/3d-models/FuseHolders/Littelfuse/Fuseholder_Clip-5x20mm_Littelfuse_111_Single.stp"
+			(offset
+				(xyz -2.05 -2.5 0.25)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -90)
 			)
 		)
 	)
@@ -4018,12 +4029,6 @@
 		(path "/c2b7cf2b-7ea7-485a-82ca-314c8ae79b50/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 5/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4125,7 +4130,7 @@
 			(uuid "ceb66fe0-3004-418c-9443-43a49390e1ff")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -4235,12 +4240,6 @@
 		(path "/2943c9ec-88d5-4c06-b460-8d9236eed70d/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 4/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4342,7 +4341,7 @@
 			(uuid "c977b6a0-e086-4fe2-857c-d0de4c5ea32f")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -4997,12 +4996,6 @@
 		(path "/65989d85-0060-4114-b0c4-fc52f8337eb4/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 1/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5104,7 +5097,7 @@
 			(uuid "867c8705-2ec6-4ffb-9cd0-9e4d3e679a11")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -6257,12 +6250,6 @@
 		(path "/7f3667be-7854-4a3b-9a02-7c0a9df0ae94/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 6/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6364,7 +6351,7 @@
 			(uuid "5c9d3c26-bc5c-4579-834d-0372eb8c5911")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -7984,12 +7971,6 @@
 		(path "/10dd0859-495d-4110-a14e-b8722b710697/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 7/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8091,7 +8072,7 @@
 			(uuid "5f679d63-aa55-4d07-b563-8e2556507f99")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -11821,12 +11802,6 @@
 		(path "/bb3ccbc0-0f13-4d70-9f71-043dbe207865/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 2/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11928,7 +11903,7 @@
 			(uuid "f642a64c-d714-4b97-8900-0f722b3dd941")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -12618,12 +12593,6 @@
 		(path "/93dff5de-cf8d-4d72-afeb-69b52fb8c324/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 3/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12725,7 +12694,7 @@
 			(uuid "8b599edd-1a48-4854-b897-3ab89e2e77cd")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -18021,12 +17990,6 @@
 		(path "/5ec3a6e6-8989-43a5-bce1-8dc0edf3b0f6/a323b5b3-b4cc-4ea4-900b-a45a0c2f647c")
 		(sheetname "/Relay Module 8/")
 		(sheetfile "relay_module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18128,7 +18091,7 @@
 			(uuid "da142df2-0540-47ca-b769-f3b6a4dec394")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
@@ -18347,12 +18310,6 @@
 		(path "/da209805-2347-444c-8570-01e9cecd1408")
 		(sheetname "/")
 		(sheetfile "relay-board.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18454,7 +18411,7 @@
 			(uuid "0c514f4f-10b3-4bd9-9f5c-14e96313811d")
 		)
 		(embedded_fonts no)
-		(model "${EXOCET_PCB_MODELS}/Connectors/Wurth/Wurth_Term_Blk_2pos_Side_Entry_5mm.stp"
+		(model "${KIPRJMOD}/../_library/3d-models/Connectors/Wuerth/Wuerth_Term_Blk_2pos_Side_Entry_5mm.stp"
 			(offset
 				(xyz -5 -4 0)
 			)
