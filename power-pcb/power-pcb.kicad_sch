@@ -476,38 +476,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 129.54 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7556c403-bd29-4947-8088-b182255feca5")
-	)
-	(junction
-		(at 129.54 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dcb9959b-0170-4335-93b6-bbf7f7390884")
-	)
-	(wire
-		(pts
-			(xy 129.54 121.92) (xy 129.54 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06113685-07aa-4636-97a3-c28aecac19ce")
-	)
-	(wire
-		(pts
-			(xy 133.35 119.38) (xy 129.54 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d35c9d8-6a61-4cd8-b0f9-c2016583711c")
-	)
 	(wire
 		(pts
 			(xy 66.04 54.61) (xy 77.47 54.61)
@@ -520,103 +488,133 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 124.46) (xy 129.54 124.46)
+			(xy 127 118.11) (xy 133.35 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2cbd8d12-a4b2-4b51-b870-5299d8f58584")
+		(uuid "1774c42b-a39b-4971-a8d5-cee4811097cf")
 	)
 	(wire
 		(pts
-			(xy 129.54 123.19) (xy 129.54 124.46)
+			(xy 66.04 71.12) (xy 77.47 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5aabf556-be30-49bb-b865-b4a8ee31a42e")
+		(uuid "1a6c7e4a-67b2-4698-a995-15ded1db40b3")
 	)
 	(wire
 		(pts
-			(xy 127 48.26) (xy 133.35 48.26)
+			(xy 127 123.19) (xy 133.35 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "73c32aa7-00d5-411f-8b83-ff15001a529f")
+		(uuid "243e4910-0543-4e4e-a9a9-8f2ce588f7a6")
 	)
 	(wire
 		(pts
-			(xy 133.35 121.92) (xy 129.54 121.92)
+			(xy 127 104.14) (xy 133.35 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ff2d5cb-e074-4e51-b53b-b83da01847e4")
+		(uuid "3ce3712b-2305-4b06-a281-898b6de460cf")
 	)
 	(wire
 		(pts
-			(xy 127 52.07) (xy 133.35 52.07)
+			(xy 127 101.6) (xy 133.35 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9cba0e26-589c-4a15-8e04-303b0baabf58")
+		(uuid "47786d53-a8a1-4d92-b933-1061058f7c23")
 	)
 	(wire
 		(pts
-			(xy 127 123.19) (xy 129.54 123.19)
+			(xy 127 96.52) (xy 133.35 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3d50cbc-49f7-4560-b462-3766f656a3ac")
+		(uuid "57f3c360-44b0-4611-babf-88c8afa87376")
 	)
 	(wire
 		(pts
-			(xy 129.54 118.11) (xy 127 118.11)
+			(xy 127 88.9) (xy 133.35 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad5af03b-2f3b-48a5-ad84-ca38b5a45a71")
+		(uuid "69b0addc-89e4-4929-9d2d-f7041be9d0ea")
 	)
 	(wire
 		(pts
-			(xy 129.54 119.38) (xy 129.54 118.11)
+			(xy 127 99.06) (xy 133.35 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8bd1920-22fb-4345-a395-6b7ccdafad99")
+		(uuid "71a7cc43-a90d-416f-be48-039e9f338306")
 	)
 	(wire
 		(pts
-			(xy 133.35 116.84) (xy 129.54 116.84)
+			(xy 127 91.44) (xy 133.35 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9cc1755-478f-447c-a222-b964a5006a84")
+		(uuid "7361f562-4767-464e-b959-9a3f4cb487a4")
 	)
 	(wire
 		(pts
-			(xy 129.54 116.84) (xy 129.54 118.11)
+			(xy 66.04 59.69) (xy 77.47 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e62230d9-b9f1-445f-b5f4-f3d61fb0971e")
+		(uuid "97a73978-adcd-4890-a1e8-b23a8c85ab04")
+	)
+	(wire
+		(pts
+			(xy 127 93.98) (xy 133.35 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdda2c02-350f-47f8-9362-213b681c68c9")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 133.35 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e45c546e-e1b2-4dff-8dd1-4cd81126ccce")
+	)
+	(wire
+		(pts
+			(xy 66.04 64.77) (xy 77.47 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f392f43a-095e-46df-861a-c890a71ab8ee")
 	)
 	(symbol
 		(lib_id "Exocet:SYM_Logo_Exocet")
@@ -809,18 +807,8 @@
 			)
 		)
 		(pin "SCL" input
-			(at 133.35 116.84 180)
-			(uuid "8e2e1b8a-28f8-45d8-ad70-24ee51fa9566")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCL" input
-			(at 133.35 119.38 180)
-			(uuid "31516c90-ebe6-494b-9ec3-9ec9f1bcc588")
+			(at 133.35 118.11 180)
+			(uuid "ccae76aa-2ab4-46ae-a7ab-b5c0ee2a8e86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -829,18 +817,8 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 133.35 121.92 180)
-			(uuid "e552f56f-7f31-4d3d-bbc1-cbfc3a2bec2f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDA" bidirectional
-			(at 133.35 124.46 180)
-			(uuid "83ef95ec-c8d0-4d6e-a92d-1ea93db79a9b")
+			(at 133.35 123.19 180)
+			(uuid "f7870ead-4243-4704-88a6-82cb667bc393")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -891,16 +869,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "+24V_CONTACTORS" input
-			(at 133.35 83.82 180)
-			(uuid "ba0c977d-ab68-4d58-a60d-024223a412f2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "AUXILIARY_BATTERY_SWITCH" input
@@ -986,72 +954,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 133.35 45.72)
-		(size 22.86 20.32)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5ed24a43-6002-419c-8340-3da1bd115259")
-		(property "Sheetname" "Charge Controller"
-			(at 133.35 45.0084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "charge_controller.kicad_sch"
-			(at 133.35 66.6246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "MPPT_TX" input
-			(at 133.35 48.26 180)
-			(uuid "368d30fd-1107-4095-a47e-0ef21b5d9f8a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "MPPT_RX" output
-			(at 133.35 52.07 180)
-			(uuid "775f7737-f86e-43ae-bb7c-f254b8d28c99")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "power-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(page "6")
 				)
 			)
@@ -1096,17 +998,7 @@
 				(justify left top)
 			)
 		)
-		(pin "MPPT_RX" input
-			(at 127 52.07 0)
-			(uuid "b9a087a9-f801-4c15-ab23-0c8c9d97f431")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SCL" bidirectional
+		(pin "SCL" output
 			(at 127 118.11 0)
 			(uuid "8eea913c-4bef-4b5f-be3a-2c5ed91897f6")
 			(effects
@@ -1136,14 +1028,114 @@
 				(justify left)
 			)
 		)
-		(pin "MPPT_TX" output
-			(at 127 48.26 0)
-			(uuid "0b2b587a-e7f6-4e92-a449-33d9ef403fbd")
+		(pin "AUXILIARY_BATTERY_SWITCH" output
+			(at 127 86.36 0)
+			(uuid "25442b01-3472-4837-bbf7-644cbb435355")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "BOP_SWITCH" output
+			(at 127 88.9 0)
+			(uuid "40c1216e-0b16-4347-9163-c610487dc697")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BRAKING_RESISTOR_SWITCH" output
+			(at 127 91.44 0)
+			(uuid "8445b5a1-661e-4540-93e8-41994096abaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DC_DC_PRECHARGE_STAGE_1" output
+			(at 127 93.98 0)
+			(uuid "4eb951f2-ae6d-4f21-b7cf-ebad3a15de02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DC_DC_PRECHARGE_STAGE_2" output
+			(at 127 96.52 0)
+			(uuid "07acd7ec-a2e8-4afb-96e5-ad04e646d4a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR_PRECHARGE_STAGE_1" output
+			(at 127 99.06 0)
+			(uuid "aba6dfae-a598-4571-93f1-1f85faa2d261")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOTOR_PRECHARGE_STAGE_2" output
+			(at 127 101.6 0)
+			(uuid "b4393185-252c-4267-8434-b7fa251c2b15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STORAGE_BATTERY_SWITCH" output
+			(at 127 104.14 0)
+			(uuid "4d6f568a-96ae-4bd9-bca2-d05cb88ae0ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN2_RX" input
+			(at 77.47 59.69 180)
+			(uuid "9f20767b-a8d9-4d0a-9556-0f82090b5be1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN2_STANDBY" output
+			(at 77.47 71.12 180)
+			(uuid "b2c5dfd7-83a9-40b7-a667-d0efd5695290")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN2_TX" output
+			(at 77.47 64.77 180)
+			(uuid "7858a0e4-ef72-48c0-9f53-b9d7c0aa6e75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1195,6 +1187,36 @@
 		(pin "DCDC_WAKEUP_EN" input
 			(at 66.04 54.61 0)
 			(uuid "af5ad968-ee9f-447f-ae91-5d55b6cf8e01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN2_RX" output
+			(at 66.04 59.69 0)
+			(uuid "12bbfa7c-664d-4ded-a4ae-6dde0d78bacf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN2_STANDBY" input
+			(at 66.04 71.12 0)
+			(uuid "6547de97-5c23-4dc1-9aac-50de0fe6e2a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN2_TX" input
+			(at 66.04 64.77 0)
+			(uuid "3c512fde-2bff-44a6-9a60-4c323c9ee8db")
 			(effects
 				(font
 					(size 1.27 1.27)

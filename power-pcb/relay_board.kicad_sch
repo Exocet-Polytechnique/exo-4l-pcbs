@@ -1429,6 +1429,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+24V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+24V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+24V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+24V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+24V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -2500,17 +2639,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 27.94) (xy 162.56 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 194 0 0 1)
-		)
-		(uuid "98856cef-b226-46ff-a652-f091c84a3c31")
-	)
-	(wire
-		(pts
 			(xy 53.34 50.8) (xy 83.82 50.8)
 		)
 		(stroke
@@ -2887,17 +3015,6 @@
 		)
 		(uuid "391d571c-db7b-4cf3-9cfc-5e3e1688ad47")
 	)
-	(hierarchical_label "+24V_CONTACTORS"
-		(shape input)
-		(at 160.02 27.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3fdaf3db-e5cd-4b4f-9ce0-f33cf8cd203b")
-	)
 	(hierarchical_label "MOTOR_PRECHARGE_STAGE_2"
 		(shape input)
 		(at 53.34 73.66 180)
@@ -3058,12 +3175,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP36")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP41")
 					(unit 1)
@@ -3165,12 +3276,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP32")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP26")
 					(unit 1)
@@ -3271,12 +3376,6 @@
 			(uuid "92c41669-20ce-41cc-a30e-70535fb7f3b5")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP34")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP28")
@@ -3393,12 +3492,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C29")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C23")
 					(unit 1)
@@ -3476,12 +3569,6 @@
 			(uuid "10cc0dc3-9353-45ba-8acd-e252814d94a0")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "#PWR056")
@@ -3598,12 +3685,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C39")
 					(unit 1)
@@ -3719,12 +3800,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C47")
 					(unit 1)
@@ -3839,12 +3914,6 @@
 			(uuid "3974c7f4-39ee-4292-9ce7-138ae8674997")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C33")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C27")
@@ -4055,16 +4124,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "J5")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "J4")
 					(unit 1)
@@ -4169,12 +4228,6 @@
 			(uuid "fd4de8b9-0e0f-4e60-842f-3c2d1413b348")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP35")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP40")
@@ -4291,12 +4344,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C25")
 					(unit 1)
@@ -4374,12 +4421,6 @@
 			(uuid "cdbf6a41-b00a-4d17-8fc2-9bdb30461d6e")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "#PWR055")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "#PWR055")
@@ -4496,12 +4537,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C32")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C26")
 					(unit 1)
@@ -4602,12 +4637,6 @@
 			(uuid "9f776f45-e277-4a49-ace0-051413648090")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP33")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP27")
@@ -4724,12 +4753,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C24")
 					(unit 1)
@@ -4831,12 +4854,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP30")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP24")
 					(unit 1)
@@ -4937,12 +4954,6 @@
 			(uuid "a42cf249-643a-465f-be44-88ea4febd811")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP31")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP25")
@@ -5059,12 +5070,6 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "C28")
 					(unit 1)
@@ -5143,14 +5148,86 @@
 		)
 		(instances
 			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "#PWR057")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+24V")
+		(at 162.56 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f38af6d1-97e6-4444-870e-b607f8091423")
+		(property "Reference" "#PWR051"
+			(at 162.56 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 162.56 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 162.56 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc985246-9341-4dd3-afcf-465b3ee13df0")
+		)
+		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
-					(reference "#PWR057")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -5249,12 +5326,6 @@
 			(uuid "ffd820b5-bb4c-4ffc-89b0-4bceb32e6fbb")
 		)
 		(instances
-			(project "power-pcb"
-				(path "/1b53d9a2-d601-49e6-8dd5-c533e891a127"
-					(reference "TP29")
-					(unit 1)
-				)
-			)
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/425bf099-ce7c-4859-b542-d86cfc5ab4fe"
 					(reference "TP23")

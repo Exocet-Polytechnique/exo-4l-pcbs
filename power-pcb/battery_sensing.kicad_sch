@@ -2072,12 +2072,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -2201,12 +2195,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
 					(reference "U18")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -2344,16 +2332,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "U6")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(symbol
@@ -2428,12 +2406,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR059")
 					(unit 1)
 				)
@@ -2572,16 +2544,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "J7")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(symbol
@@ -2657,12 +2619,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR064")
 					(unit 1)
 				)
@@ -2794,16 +2750,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "TP37")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(symbol
@@ -2883,12 +2829,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -2964,12 +2904,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR061")
 					(unit 1)
 				)
@@ -3100,12 +3034,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "R17")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3180,12 +3108,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR063")
 					(unit 1)
 				)
@@ -3265,12 +3187,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR058")
 					(unit 1)
 				)
@@ -3388,12 +3304,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
 					(reference "R31")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3516,16 +3426,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
 					(reference "TP49")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "TP38")
 					(unit 1)
 					(variant
 						(name "JLCPCB")
@@ -3659,12 +3559,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "C38")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3793,16 +3687,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "TP39")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(symbol
@@ -3878,12 +3762,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
 					(reference "#PWR065")
 					(unit 1)
 				)
@@ -4001,12 +3879,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
 					(reference "C36")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -4144,16 +4016,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(reference "J6")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(sheet
@@ -4245,14 +4107,9 @@
 			)
 		)
 		(instances
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde"
-					(page "5")
-				)
-			)
 			(project ""
 				(path "/0d28d8bf-89ce-421b-9bb5-dd59ed85128d"
-					(page "")
+					(page "#")
 				)
 			)
 			(project "power-pcb"

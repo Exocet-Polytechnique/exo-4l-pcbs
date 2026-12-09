@@ -254,6 +254,278 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Amplifier_Operational:MCP6002-xSN"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MCP6002-xSN"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dual opamp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_3_1"
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Analog_ADC:ADS1015IDGS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -522,265 +794,6 @@
 						)
 					)
 					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Screw_Terminal_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Screw_Terminal_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "screw terminal"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Screw_Terminal_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 2.8702) (xy 0.3302 2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 3.048) (xy 0.508 2.2098)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1391,319 +1404,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Opamp_Dual"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Opamp_Dual"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual operational amplifier"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Name" "kicad_builtin_opamp_dual"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "SUBCKT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vee 5=in2+ 6=in2- 7=out2 8=vcc"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "dual opamp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* MSOP*3x3mm*P0.65mm* SSOP*2.95x2.8mm*P0.65mm* TSSOP*3x3mm*P0.65mm* VSSOP*P0.5mm* TO?99*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Opamp_Dual_1_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Opamp_Dual_2_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Opamp_Dual_3_1"
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1834,6 +1534,312 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Exocet:Screw_Terminal_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J5"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x03"
+				(at 2.54 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Exocet:Wuerth_Term_Blk_3pos_Side_Entry_5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/691137710003.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFR" "Wuerth Eletronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "691137710003"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:* *Wuerth*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 2.8702) (xy 0.3302 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 3.048) (xy 0.508 2.2098)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4430,12 +4436,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U10")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4564,16 +4564,6 @@
 					)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP47")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4686,12 +4676,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C32")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -4810,12 +4794,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C45")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -4926,12 +4904,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "L2")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -5067,12 +5039,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U12")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5147,12 +5113,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#FLG04")
 					(unit 1)
 				)
@@ -5271,173 +5231,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 224.79 39.37 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32ec69d0-6dd7-41c4-9ee8-78cc73eebd9d")
-		(property "Reference" "U8"
-			(at 223.52 38.0999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MCP6002T"
-			(at 223.52 40.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual operational amplifier"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C7377"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR" "Microchip"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MCP6002T-I/SN"
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 224.79 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "f7846469-ed36-4169-a036-de599615a227")
-		)
-		(pin "5"
-			(uuid "3247cb88-90a4-49b1-9749-a707264751ed")
-		)
-		(pin "6"
-			(uuid "e09da6b1-e097-4090-8422-cb3e405cce21")
-		)
-		(pin "7"
-			(uuid "4af81ce6-bfa7-42a7-b2d5-3f38df67f152")
-		)
-		(pin "2"
-			(uuid "427688b8-3f21-450d-9126-4e87219f7536")
-		)
-		(pin "3"
-			(uuid "5558837e-eebb-4666-84b5-a46ad8f993b3")
-		)
-		(pin "1"
-			(uuid "ec00785b-e6d9-4570-8033-ebeded0fc897")
-		)
-		(pin "4"
-			(uuid "98e11ae5-c503-416e-94e5-3472eb0afd8a")
-		)
-		(instances
-			(project "power-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U8")
-					(unit 3)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U9")
-					(unit 3)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5517,16 +5310,10 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "Exocet:Screw_Terminal_01x03")
 		(at 24.13 36.83 0)
 		(mirror y)
 		(unit 1)
@@ -5571,7 +5358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/691137710003.pdf"
 			(at 24.13 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5650,16 +5437,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "J5")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "J8")
 					(unit 1)
 					(variant
 						(name "JLCPCB")
@@ -5781,12 +5558,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R23")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -5886,12 +5657,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP35")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP48")
 					(unit 1)
 				)
 			)
@@ -6011,12 +5776,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R27")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6118,12 +5877,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP42")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6222,12 +5975,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP30")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP43")
 					(unit 1)
 				)
 			)
@@ -6369,12 +6116,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U11")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6453,9 +6194,101 @@
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6002-xSN")
+		(at 160.02 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77428b79-3f5b-4ece-a412-997d4f884edd")
+		(property "Reference" "U6"
+			(at 160.02 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6002T"
+			(at 160.02 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 160.02 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 160.02 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+			(at 160.02 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "1a66285c-720a-4410-9af4-56274600924d")
+		)
+		(pin "6"
+			(uuid "03c9bce6-9961-4cb2-a713-b4220accc086")
+		)
+		(pin "8"
+			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e2")
+		)
+		(pin "1"
+			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cb")
+		)
+		(pin "2"
+			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a668")
+		)
+		(pin "4"
+			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cde")
+		)
+		(pin "3"
+			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47893")
+		)
+		(pin "5"
+			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7e")
+		)
+		(instances
 			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "#FLG05")
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -6573,12 +6406,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R21")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6690,12 +6517,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -6811,12 +6632,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C29")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -6936,170 +6751,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 173.99 50.8 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e99413a-8f03-4b6d-9933-e5cceda4e440")
-		(property "Reference" "U8"
-			(at 173.99 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6002T"
-			(at 173.99 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual operational amplifier"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C7377"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR" "Microchip"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MCP6002T-I/SN"
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 173.99 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "72edadb3-32b8-47a6-8a38-05f5b116ed78")
-		)
-		(pin "5"
-			(uuid "6a367153-2e1b-4ae9-bb99-ad3d8e197477")
-		)
-		(pin "6"
-			(uuid "0a464bcb-f4b7-4473-95cf-6cec9721fb16")
-		)
-		(pin "7"
-			(uuid "ec10563d-f54c-4263-a3b1-1a3124e80776")
-		)
-		(pin "2"
-			(uuid "427688b8-3f21-450d-9126-4e87219f7534")
-		)
-		(pin "3"
-			(uuid "5558837e-eebb-4666-84b5-a46ad8f993b1")
-		)
-		(pin "1"
-			(uuid "ec00785b-e6d9-4570-8033-ebeded0fc895")
-		)
-		(pin "4"
-			(uuid "c657ec0d-e397-4556-b271-ea282eb6659d")
-		)
-		(instances
-			(project "power-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U8")
-					(unit 2)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U9")
-					(unit 2)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7175,12 +6826,6 @@
 		(instances
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "#PWR069")
 					(unit 1)
 				)
@@ -7298,12 +6943,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "L4")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7402,12 +7041,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP32")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP45")
 					(unit 1)
 				)
 			)
@@ -7522,12 +7155,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R29")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -7646,12 +7273,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C44")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7751,170 +7372,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "TP33")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Opamp_Dual")
-		(at 160.02 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd08ff43-8abe-4310-bf38-1d07d2a9aeb6")
-		(property "Reference" "U8"
-			(at 160.02 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6002T"
-			(at 160.02 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual operational amplifier"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C7377"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFR" "Microchip"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MCP6002T-I/SN"
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 160.02 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "72edadb3-32b8-47a6-8a38-05f5b116ed79")
-		)
-		(pin "5"
-			(uuid "3247cb88-90a4-49b1-9749-a707264751ec")
-		)
-		(pin "6"
-			(uuid "e09da6b1-e097-4090-8422-cb3e405cce20")
-		)
-		(pin "7"
-			(uuid "4af81ce6-bfa7-42a7-b2d5-3f38df67f151")
-		)
-		(pin "2"
-			(uuid "f142d2fc-8d5a-4751-9509-3908f32d45d3")
-		)
-		(pin "3"
-			(uuid "dd878285-0c9a-4e0b-8911-13b2e43529be")
-		)
-		(pin "1"
-			(uuid "e7a7dde1-946b-4e06-b83c-dec879d1e550")
-		)
-		(pin "4"
-			(uuid "c657ec0d-e397-4556-b271-ea282eb6659e")
-		)
-		(instances
-			(project "power-pcb"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -8029,12 +7486,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -8166,14 +7617,104 @@
 					)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6002-xSN")
+		(at 224.79 39.37 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c730bdde-1499-46f0-bf4d-59fb50ce5ccd")
+		(property "Reference" "U6"
+			(at 223.52 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6002T"
+			(at 223.52 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 224.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 224.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+			(at 224.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "1a66285c-720a-4410-9af4-56274600924d")
+		)
+		(pin "6"
+			(uuid "03c9bce6-9961-4cb2-a713-b4220accc086")
+		)
+		(pin "8"
+			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e2")
+		)
+		(pin "1"
+			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cb")
+		)
+		(pin "2"
+			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a668")
+		)
+		(pin "4"
+			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cde")
+		)
+		(pin "3"
+			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47893")
+		)
+		(pin "5"
+			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7e")
+		)
+		(instances
 			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "TP44")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(dnp yes)
-					)
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U6")
+					(unit 3)
 				)
 			)
 		)
@@ -8288,12 +7829,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C31")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -8412,12 +7947,6 @@
 					(unit 1)
 				)
 			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C46")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -8532,10 +8061,102 @@
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6002-xSN")
+		(at 173.99 50.8 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fcc2fb86-9600-4e0b-a51b-be803470b256")
+		(property "Reference" "U6"
+			(at 173.99 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6002T"
+			(at 173.99 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 173.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 173.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+			(at 173.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "1a66285c-720a-4410-9af4-56274600924d")
+		)
+		(pin "6"
+			(uuid "03c9bce6-9961-4cb2-a713-b4220accc086")
+		)
+		(pin "8"
+			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e2")
+		)
+		(pin "1"
+			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cb")
+		)
+		(pin "2"
+			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a668")
+		)
+		(pin "4"
+			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cde")
+		)
+		(pin "3"
+			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47893")
+		)
+		(pin "5"
+			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7e")
+		)
+		(instances
 			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "R22")
-					(unit 1)
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
+					(reference "U6")
+					(unit 2)
 				)
 			)
 		)
@@ -8650,12 +8271,6 @@
 			(project "power-pcb"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136/0d28d8bf-89ce-421b-9bb5-dd59ed85128d/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
 					(reference "C30")
-					(unit 1)
-				)
-			)
-			(project "power-pcb"
-				(path "/4fa3a345-be46-4633-8a78-edcbd88dbbde/8fb4f303-6015-43c7-8ed5-184ae7a46e4e"
-					(reference "C41")
 					(unit 1)
 				)
 			)

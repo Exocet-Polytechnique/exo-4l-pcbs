@@ -707,7 +707,7 @@
         "uuid": "4b4cf3aa-c94c-4150-b9c5-35049cd71136"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-50,#PWR55-69,#PWR72-73,#PWR84-85,#SYM1-2,C1-48,C54,C62-63,D1-6,F1-2,FB1,H1-4,J1-10,J12,JP1-4,L1-2,L4-5,Q1-2,R1-31,R38,SW1,SYM1-2,TP1-50,TP68-71,U1-18,U24-25,Y1",
+    "used_designators": "#FLG1-5,#PWR1-51,#PWR55-69,#PWR72-73,#PWR84-85,#SYM1-2,C1-48,C54,C62-63,D1-6,F1-2,FB1,H1-4,J1-10,J12,JP1-4,L1-2,L4-5,Q1-2,R1-31,R38,SW1,SYM1-2,TP1-50,TP68-71,U1-18,U24-25,Y1",
     "variants": [
       {
         "name": "JLCPCB"
@@ -734,14 +734,6 @@
     [
       "8fb4f303-6015-43c7-8ed5-184ae7a46e4e",
       "Auxiliary Battery I-V Sensing"
-    ],
-    [
-      "5ed24a43-6002-419c-8340-3da1bd115259",
-      "Charge Controller"
-    ],
-    [
-      "18e5a52c-8986-4329-8da4-3f21da626e3c",
-      "Charge Controller Isolated UART"
     ],
     [
       "425bf099-ce7c-4859-b542-d86cfc5ab4fe",
