@@ -7687,28 +7687,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "1a66285c-720a-4410-9af4-56274600924d")
+			(uuid "1a66285c-720a-4410-9af4-56274600924e")
 		)
 		(pin "6"
-			(uuid "03c9bce6-9961-4cb2-a713-b4220accc086")
+			(uuid "03c9bce6-9961-4cb2-a713-b4220accc087")
 		)
 		(pin "8"
-			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e2")
+			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e3")
 		)
 		(pin "1"
-			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cb")
+			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cc")
 		)
 		(pin "2"
-			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a668")
+			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a669")
 		)
 		(pin "4"
-			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cde")
+			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cdf")
 		)
 		(pin "3"
-			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47893")
+			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47894")
 		)
 		(pin "5"
-			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7e")
+			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7f")
 		)
 		(instances
 			(project "power-pcb"
@@ -8129,28 +8129,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "1a66285c-720a-4410-9af4-56274600924d")
+			(uuid "1a66285c-720a-4410-9af4-56274600924f")
 		)
 		(pin "6"
-			(uuid "03c9bce6-9961-4cb2-a713-b4220accc086")
+			(uuid "03c9bce6-9961-4cb2-a713-b4220accc088")
 		)
 		(pin "8"
-			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e2")
+			(uuid "e28b4fdf-02a1-4c91-9ed4-923d6ced26e4")
 		)
 		(pin "1"
-			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cb")
+			(uuid "c760a71c-faad-40c1-9d0d-e863384f56cd")
 		)
 		(pin "2"
-			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a668")
+			(uuid "cc720709-6466-4c8b-b7a4-20c7e815a66a")
 		)
 		(pin "4"
-			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8cde")
+			(uuid "381afe8c-ad4a-4b1a-a614-a783449e8ce0")
 		)
 		(pin "3"
-			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47893")
+			(uuid "61e4455a-737b-46d6-b9db-eec4e4d47895")
 		)
 		(pin "5"
-			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a7e")
+			(uuid "60513780-6ebf-4a72-834d-704b0eaf1a80")
 		)
 		(instances
 			(project "power-pcb"

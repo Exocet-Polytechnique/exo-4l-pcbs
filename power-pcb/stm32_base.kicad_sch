@@ -9428,7 +9428,7 @@
 		)
 		(uuid "24d801c3-31fe-46a5-bed8-5ee51cb5f6ac")
 	)
-	(hierarchical_label "MOTOR_PRECHARGE_STAGE_1"
+	(hierarchical_label "SWITCH5"
 		(shape output)
 		(at 118.11 154.94 0)
 		(effects
@@ -9439,7 +9439,7 @@
 		)
 		(uuid "342982db-8140-4732-a2f1-7ea78b08dac0")
 	)
-	(hierarchical_label "BOP_SWITCH"
+	(hierarchical_label "SWITCH1"
 		(shape output)
 		(at 69.85 134.62 180)
 		(effects
@@ -9450,7 +9450,7 @@
 		)
 		(uuid "3efaac3a-7b7a-4961-881c-2d2b721483c2")
 	)
-	(hierarchical_label "DC_DC_PRECHARGE_STAGE_2"
+	(hierarchical_label "SWITCH4"
 		(shape output)
 		(at 118.11 152.4 0)
 		(effects
@@ -9461,7 +9461,7 @@
 		)
 		(uuid "3ff24fce-af70-459e-aec1-1f814a59e960")
 	)
-	(hierarchical_label "AUXILIARY_BATTERY_SWITCH"
+	(hierarchical_label "SWITCH8"
 		(shape output)
 		(at 118.11 175.26 0)
 		(effects
@@ -9472,7 +9472,7 @@
 		)
 		(uuid "58779603-81b6-41f3-b351-636e226982bc")
 	)
-	(hierarchical_label "BRAKING_RESISTOR_SWITCH"
+	(hierarchical_label "SWITCH7"
 		(shape output)
 		(at 118.11 167.64 0)
 		(effects
@@ -9516,7 +9516,7 @@
 		)
 		(uuid "910dde2d-ccb6-48c1-b7bc-5d475a70f401")
 	)
-	(hierarchical_label "STORAGE_BATTERY_SWITCH"
+	(hierarchical_label "SWITCH2"
 		(shape output)
 		(at 69.85 137.16 180)
 		(effects
@@ -9527,7 +9527,7 @@
 		)
 		(uuid "b533bb4e-8e09-486b-9ef0-294afbb50519")
 	)
-	(hierarchical_label "DC_DC_PRECHARGE_STAGE_1"
+	(hierarchical_label "SWITCH3"
 		(shape output)
 		(at 118.11 149.86 0)
 		(effects
@@ -9538,7 +9538,7 @@
 		)
 		(uuid "f6b171c8-e748-42d7-9e18-73b129fc8049")
 	)
-	(hierarchical_label "MOTOR_PRECHARGE_STAGE_2"
+	(hierarchical_label "SWITCH6"
 		(shape output)
 		(at 118.11 165.1 0)
 		(effects
@@ -11177,6 +11177,7 @@
 		)
 		(pin "35"
 			(uuid "4025eb0d-6294-437f-9430-3ae3c88b3b3b")
+			(alternate "FDCAN2_TX")
 		)
 		(pin "1"
 			(uuid "78f79316-ef46-42ce-9661-9b66f29681e7")
@@ -11186,6 +11187,7 @@
 		)
 		(pin "34"
 			(uuid "a1d11485-295f-4e05-a167-d9e712ccc613")
+			(alternate "FDCAN2_RX")
 		)
 		(pin "22"
 			(uuid "069e7bf1-98c9-4c9d-a1f9-94a1ef2bf7b4")

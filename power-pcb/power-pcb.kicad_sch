@@ -871,9 +871,9 @@
 				(justify left top)
 			)
 		)
-		(pin "AUXILIARY_BATTERY_SWITCH" input
+		(pin "SWITCH1" input
 			(at 133.35 86.36 180)
-			(uuid "3e41e8c0-b075-449b-8059-ef24b003423b")
+			(uuid "37722f4f-fe64-45f2-b703-06d4c0a70ff7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -881,9 +881,9 @@
 				(justify left)
 			)
 		)
-		(pin "BOP_SWITCH" input
+		(pin "SWITCH2" input
 			(at 133.35 88.9 180)
-			(uuid "58b94774-5fde-4120-948f-3bafe8deafcb")
+			(uuid "fc317d58-83d5-490b-8eab-5634000fb473")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -891,9 +891,9 @@
 				(justify left)
 			)
 		)
-		(pin "BRAKING_RESISTOR_SWITCH" input
+		(pin "SWITCH3" input
 			(at 133.35 91.44 180)
-			(uuid "e0ed4cf7-1174-421d-88cb-7fda6b9e0348")
+			(uuid "9c78704b-330b-45be-96b4-33062f4c98b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -901,9 +901,9 @@
 				(justify left)
 			)
 		)
-		(pin "DC_DC_PRECHARGE_STAGE_1" input
+		(pin "SWITCH4" input
 			(at 133.35 93.98 180)
-			(uuid "24ce4c84-4a1a-4cb6-89f3-2d7324860108")
+			(uuid "69dbf7a2-d02c-4d41-b0c8-cee0368856d9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -911,9 +911,9 @@
 				(justify left)
 			)
 		)
-		(pin "DC_DC_PRECHARGE_STAGE_2" input
+		(pin "SWITCH5" input
 			(at 133.35 96.52 180)
-			(uuid "3a485cb1-db86-4f06-80dc-ddf0c5e920f9")
+			(uuid "6feae119-1e41-4809-ac94-546b5f83f9b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -921,9 +921,9 @@
 				(justify left)
 			)
 		)
-		(pin "MOTOR_PRECHARGE_STAGE_1" input
+		(pin "SWITCH6" input
 			(at 133.35 99.06 180)
-			(uuid "fc1999f8-c079-496c-a7e9-52bf101acccf")
+			(uuid "1aee3b42-699f-4e04-9dc4-be3bfed633f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -931,9 +931,9 @@
 				(justify left)
 			)
 		)
-		(pin "MOTOR_PRECHARGE_STAGE_2" input
+		(pin "SWITCH7" input
 			(at 133.35 101.6 180)
-			(uuid "a9065fd8-dc86-4a17-ac14-5fd2b1748698")
+			(uuid "2bda3164-1cf2-47e1-9f55-3a413408164a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -941,9 +941,9 @@
 				(justify left)
 			)
 		)
-		(pin "STORAGE_BATTERY_SWITCH" input
+		(pin "SWITCH8" input
 			(at 133.35 104.14 180)
-			(uuid "c5404048-a329-4e14-849b-df0d9dd18d26")
+			(uuid "fa1d37b6-f131-451d-9abf-de5d627deb02")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -961,7 +961,7 @@
 	)
 	(sheet
 		(at 77.47 36.83)
-		(size 49.53 101.6)
+		(size 49.53 109.22)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1028,86 +1028,6 @@
 				(justify left)
 			)
 		)
-		(pin "AUXILIARY_BATTERY_SWITCH" output
-			(at 127 86.36 0)
-			(uuid "25442b01-3472-4837-bbf7-644cbb435355")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BOP_SWITCH" output
-			(at 127 88.9 0)
-			(uuid "40c1216e-0b16-4347-9163-c610487dc697")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BRAKING_RESISTOR_SWITCH" output
-			(at 127 91.44 0)
-			(uuid "8445b5a1-661e-4540-93e8-41994096abaa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DC_DC_PRECHARGE_STAGE_1" output
-			(at 127 93.98 0)
-			(uuid "4eb951f2-ae6d-4f21-b7cf-ebad3a15de02")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DC_DC_PRECHARGE_STAGE_2" output
-			(at 127 96.52 0)
-			(uuid "07acd7ec-a2e8-4afb-96e5-ad04e646d4a5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "MOTOR_PRECHARGE_STAGE_1" output
-			(at 127 99.06 0)
-			(uuid "aba6dfae-a598-4571-93f1-1f85faa2d261")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "MOTOR_PRECHARGE_STAGE_2" output
-			(at 127 101.6 0)
-			(uuid "b4393185-252c-4267-8434-b7fa251c2b15")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STORAGE_BATTERY_SWITCH" output
-			(at 127 104.14 0)
-			(uuid "4d6f568a-96ae-4bd9-bca2-d05cb88ae0ec")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "CAN2_RX" input
 			(at 77.47 59.69 180)
 			(uuid "9f20767b-a8d9-4d0a-9556-0f82090b5be1")
@@ -1136,6 +1056,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "SWITCH1" output
+			(at 127 86.36 0)
+			(uuid "e6b06383-6242-4a1f-a676-cab84f5a7ac0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH2" output
+			(at 127 88.9 0)
+			(uuid "177304f7-5db2-472a-a304-30e80cf69931")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH3" output
+			(at 127 91.44 0)
+			(uuid "5d032684-318d-4dca-b21c-c5d65df44d15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH4" output
+			(at 127 93.98 0)
+			(uuid "580ecad2-8501-46c4-8ed7-80c53f9c2dc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH5" output
+			(at 127 96.52 0)
+			(uuid "1f9a752b-7527-44ef-9701-412d3343fe3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH6" output
+			(at 127 99.06 0)
+			(uuid "9d026c3e-7a17-4354-9c1d-475f65f86b62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH7" output
+			(at 127 101.6 0)
+			(uuid "c896d63c-50fc-4362-a4bb-5e382901a1f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWITCH8" output
+			(at 127 104.14 0)
+			(uuid "fb50a679-e02c-4587-8b2c-cd962998620d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

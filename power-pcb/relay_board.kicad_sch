@@ -2993,7 +2993,7 @@
 		)
 		(uuid "ff2d71e3-fc87-4288-bfcf-06b18a13cce9")
 	)
-	(hierarchical_label "AUXILIARY_BATTERY_SWITCH"
+	(hierarchical_label "SWITCH8"
 		(shape input)
 		(at 53.34 88.9 180)
 		(effects
@@ -3004,7 +3004,7 @@
 		)
 		(uuid "1c53d423-cad1-4711-bb25-5d7b4b1fbfd5")
 	)
-	(hierarchical_label "MOTOR_PRECHARGE_STAGE_1"
+	(hierarchical_label "SWITCH5"
 		(shape input)
 		(at 53.34 66.04 180)
 		(effects
@@ -3015,7 +3015,7 @@
 		)
 		(uuid "391d571c-db7b-4cf3-9cfc-5e3e1688ad47")
 	)
-	(hierarchical_label "MOTOR_PRECHARGE_STAGE_2"
+	(hierarchical_label "SWITCH6"
 		(shape input)
 		(at 53.34 73.66 180)
 		(effects
@@ -3026,7 +3026,7 @@
 		)
 		(uuid "56f0c463-0967-4dd6-a5f5-5a326e2e64da")
 	)
-	(hierarchical_label "STORAGE_BATTERY_SWITCH"
+	(hierarchical_label "SWITCH2"
 		(shape input)
 		(at 53.34 43.18 180)
 		(effects
@@ -3037,7 +3037,7 @@
 		)
 		(uuid "5dbd2a3f-1965-4a16-906b-0b16cb39f21f")
 	)
-	(hierarchical_label "DC_DC_PRECHARGE_STAGE_2"
+	(hierarchical_label "SWITCH4"
 		(shape input)
 		(at 53.34 58.42 180)
 		(effects
@@ -3048,7 +3048,7 @@
 		)
 		(uuid "8af702a9-d14c-4f03-8275-2b875ee21686")
 	)
-	(hierarchical_label "BRAKING_RESISTOR_SWITCH"
+	(hierarchical_label "SWITCH7"
 		(shape input)
 		(at 53.34 81.28 180)
 		(effects
@@ -3059,7 +3059,7 @@
 		)
 		(uuid "a2239c4c-a996-47fb-9755-e3c9844f7be0")
 	)
-	(hierarchical_label "DC_DC_PRECHARGE_STAGE_1"
+	(hierarchical_label "SWITCH3"
 		(shape input)
 		(at 53.34 50.8 180)
 		(effects
@@ -3070,7 +3070,7 @@
 		)
 		(uuid "e9492ebe-799a-4860-9701-8b9132e85015")
 	)
-	(hierarchical_label "BOP_SWITCH"
+	(hierarchical_label "SWITCH1"
 		(shape input)
 		(at 53.34 35.56 180)
 		(effects
