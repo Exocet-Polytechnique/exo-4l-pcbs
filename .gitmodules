@@ -1,0 +1,3 @@
+[submodule "_library/3d-models"]
+	path = _library/3d-models
+	url = git@github.com:Exocet-Polytechnique/pcb-3d-models.git

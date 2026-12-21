@@ -41,3 +41,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# _Place Footprints_ plugin files
+*place_footprints.*
+
+# Exported 3d models
+*.step
