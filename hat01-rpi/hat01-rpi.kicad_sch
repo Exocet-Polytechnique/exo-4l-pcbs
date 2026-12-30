@@ -5973,12 +5973,6 @@
 		(uuid "bffc02f2-5cdd-435c-967f-432e84b8f659")
 	)
 	(junction
-		(at 115.57 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c104b265-5240-45d9-aec5-41b3cd2bf235")
-	)
-	(junction
 		(at 44.45 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6025,12 +6019,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df7edbd0-aada-419b-9a06-e30d9a506192")
-	)
-	(junction
-		(at 104.14 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eab8f066-0196-4543-975c-13e7f54d8d6e")
 	)
 	(junction
 		(at 255.27 83.82)
@@ -6396,16 +6384,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 36.83) (xy 115.57 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "246e57f4-7642-4ed5-a9ca-fa68adf869e3")
-	)
-	(wire
-		(pts
 			(xy 90.17 36.83) (xy 90.17 38.1)
 		)
 		(stroke
@@ -6646,16 +6624,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 38.1) (xy 104.14 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4889bea6-5862-4362-b836-dde6b6ce6737")
-	)
-	(wire
-		(pts
 			(xy 154.94 162.56) (xy 148.59 162.56)
 		)
 		(stroke
@@ -6793,16 +6761,6 @@
 			(type default)
 		)
 		(uuid "55f07c34-8800-4572-8495-d7b129824b5b")
-	)
-	(wire
-		(pts
-			(xy 115.57 29.21) (xy 115.57 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56694677-eae7-4524-a255-35a3b53dc56e")
 	)
 	(wire
 		(pts
@@ -14889,117 +14847,6 @@
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "TP9")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 115.57 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c8f2e6d2-ebdb-4395-8af7-0b686dd1a075")
-		(property "Reference" "C13"
-			(at 119.38 31.7499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 119.38 34.2899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 116.5352 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitor"
-			(at 115.57 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IPN" "CAP-0005"
-			(at 115.57 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" ""
-			(at 115.57 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3270d35f-e561-48e0-ba87-6b250dd4a5cd")
-		)
-		(pin "1"
-			(uuid "d82c1012-a379-469a-9f71-fb528a7da26e")
-		)
-		(instances
-			(project "hat01-rpi"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "C13")
-					(unit 1)
-					(variant
-						(name "JLCPCB")
-						(field
-							(name "JLCPCB")
-							(value "C307331")
-						)
-					)
 				)
 			)
 		)
