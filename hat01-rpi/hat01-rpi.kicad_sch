@@ -5997,6 +5997,12 @@
 		(uuid "cca08d96-8108-44f0-8719-92d2c8d12fa7")
 	)
 	(junction
+		(at 53.34 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d83f7c3e-0e9b-4f80-9fa2-a66fd89e8b3a")
+	)
+	(junction
 		(at 66.04 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6987,6 +6993,16 @@
 			(type default)
 		)
 		(uuid "6a26691d-5597-4e49-b7eb-36ef18821332")
+	)
+	(wire
+		(pts
+			(xy 53.34 78.74) (xy 53.34 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3d5997-5d5e-4695-a223-d06ef61ee742")
 	)
 	(wire
 		(pts
@@ -15834,6 +15850,84 @@
 			(project "hat01-rpi"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 53.34 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0869dad-dfe5-4c43-aacc-ac4cd8753f3f")
+		(property "Reference" "#FLG01"
+			(at 53.34 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d4ff568-a4cb-4f36-affc-979352e488da")
+		)
+		(instances
+			(project "hat01-rpi"
+				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
