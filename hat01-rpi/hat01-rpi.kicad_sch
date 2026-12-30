@@ -6766,16 +6766,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 162.56) (xy 102.87 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5347df16-d7d4-4cd1-ba09-2793473093f9")
-	)
-	(wire
-		(pts
 			(xy 24.13 167.64) (xy 24.13 185.42)
 		)
 		(stroke
@@ -7636,16 +7626,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 162.56) (xy 102.87 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5f0cdc3-5b5b-4553-be47-fb7623397ec1")
-	)
-	(wire
-		(pts
 			(xy 69.85 152.4) (xy 71.12 152.4)
 		)
 		(stroke
@@ -7883,16 +7863,6 @@
 			(justify right bottom)
 		)
 		(uuid "2d190489-57cf-4263-b234-ed4fdc8be3ca")
-	)
-	(label "DCDC_VSENSE"
-		(at 116.84 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3898aac9-45c0-44ff-acfe-b7e1025c3f92")
 	)
 	(label "GPIO25"
 		(at 87.63 162.56 180)
@@ -8438,85 +8408,6 @@
 			(project "hat01-rpi"
 				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
 					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 102.87 163.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0529486b-a4f2-44f7-b9e5-d3f83b5ec49a")
-		(property "Reference" "TP7"
-			(at 105.41 165.8619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Pad"
-			(at 105.41 168.4019 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 97.79 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "VSENSE"
-			(at 102.87 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "016441c4-850a-4d65-bc99-2a5460355a44")
-		)
-		(instances
-			(project "hat01-rpi"
-				(path "/4b4cf3aa-c94c-4150-b9c5-35049cd71136"
-					(reference "TP7")
 					(unit 1)
 				)
 			)
