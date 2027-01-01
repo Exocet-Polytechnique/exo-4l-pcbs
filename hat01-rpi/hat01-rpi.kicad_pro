@@ -704,7 +704,7 @@
         "uuid": "4b4cf3aa-c94c-4150-b9c5-35049cd71136"
       }
     ],
-    "used_designators": "L1-4,FB1,JP1-6,J1-9,Q1,HS1-2,TP1-33,R1-18,SYM1-2,SW1,#FLG1-5,Y1-2,#PWR1-79,#SYM1-2,H1-8,C1-31,D1-16,U1-7,F1-4",
+    "used_designators": "SYM1-2,SW1,#FLG1-5,JP1-6,TP1-33,R1-18,J1-9,F1-4,Q1,HS1-2,U1-7,D1-16,C1-31,L1-4,FB1,#PWR1-79,Y1-2,#SYM1-2,H1-8",
     "variants": [
       {
         "name": "JLCPCB"
